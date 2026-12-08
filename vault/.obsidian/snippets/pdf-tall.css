@@ -1,0 +1,43 @@
+/* ===== 内嵌 PDF 阅读优化 =====
+   原因：本库开着「可读行宽」，正文栏被限制在约 700px，整页 PDF 塞进去被等比缩得很小；
+        再加上 Obsidian 默认内嵌高度只有几百像素，就更难读了。
+   做法：① 论文卡片把正文栏放开到「整个窗格宽度」（其它笔记仍保持可读宽度）；
+        ② 内嵌 PDF 撑满宽度；
+        ③ 高度交给链接里的 #height=850，这里只做兜底。
+   注：同时用 cssclasses(.paper-card) 和 :has() 两种选择器，兼容不同 Obsidian 版本。 */
+
+/* ① 论文卡片：正文栏放开到窗格宽度 */
+.paper-card.markdown-preview-view,
+.paper-card.markdown-source-view,
+.markdown-preview-view:has(.pdf-embed),
+.markdown-source-view:has(.pdf-embed) {
+  --file-line-width: 100% !important;
+}
+
+.paper-card .markdown-preview-sizer,
+.paper-card .cm-sizer,
+.markdown-preview-sizer:has(.pdf-embed),
+.cm-sizer:has(.pdf-embed) {
+  max-width: none !important;
+  width: 100% !important;
+}
+
+/* ② 内嵌 PDF 撑满宽度（宽度不能靠 # 参数设，只能靠 CSS） */
+.internal-embed.pdf-embed,
+.markdown-embed.pdf-embed {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.internal-embed.pdf-embed .pdf-container,
+.internal-embed.pdf-embed .pdf-viewer,
+.internal-embed.pdf-embed iframe {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* ③ 高度兜底：行内 #height=850 优先，主题把它压回去时用这条 */
+.internal-embed.pdf-embed,
+.internal-embed.pdf-embed .pdf-container {
+  min-height: 850px;
+}

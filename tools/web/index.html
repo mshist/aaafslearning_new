@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小样本学习 · 科研知识库</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --panel:#ffffff; --border:#e3e5e8; --border-soft:#eef0f3;
+    --text:#1a1c1f; --muted:#6b7280; --faint:#9aa1ab;
+    --accent:#2563eb; --accent-soft:#eff4ff;
+    --paper:#2563eb; --method:#7c3aed; --concept:#c2740a; --domain:#0d9488;
+    --note:#64748b; --source:#be123c;
+    --radius:10px;
+    --mono:ui-monospace,SFMono-Regular,"Cascadia Mono",Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
+    font-size:14px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  header{
+    background:var(--panel);border-bottom:1px solid var(--border);
+    padding:14px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+    position:sticky;top:0;z-index:20;
+  }
+  .brand{font-weight:650;font-size:15px;letter-spacing:.2px;display:flex;align-items:center;gap:8px}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .stats{display:flex;gap:14px;margin-left:auto;font-size:12px;color:var(--muted);flex-wrap:wrap}
+  .stats b{color:var(--text);font-weight:600}
+
+  .searchbar{padding:18px 22px 10px;max-width:1400px;margin:0 auto;width:100%}
+  .searchbox{position:relative;display:flex;gap:10px}
+  #q{
+    flex:1;padding:13px 16px 13px 42px;font-size:15px;border:1px solid var(--border);
+    border-radius:var(--radius);background:var(--panel);color:var(--text);
+    outline:none;transition:.15s;font-family:inherit;
+  }
+  #q:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+  .searchbox .ico{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--faint);font-size:15px}
+  #go{
+    padding:0 22px;border:none;border-radius:var(--radius);background:var(--accent);
+    color:#fff;font-size:14px;font-weight:550;cursor:pointer;font-family:inherit;
+  }
+  #go:hover{background:#1d4ed8}
+
+  .filters{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px;align-items:center}
+  .chip{
+    padding:5px 12px;border-radius:20px;border:1px solid var(--border);background:var(--panel);
+    cursor:pointer;font-size:12.5px;color:var(--muted);user-select:none;transition:.12s;
+  }
+  .chip:hover{border-color:#cbd5e1;color:var(--text)}
+  .chip.on{background:var(--text);border-color:var(--text);color:#fff}
+  .sep{width:1px;height:16px;background:var(--border);margin:0 4px}
+
+  main{max-width:1400px;margin:0 auto;padding:8px 22px 40px;display:grid;
+       grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+  @media(max-width:1000px){main{grid-template-columns:1fr}}
+
+  .panel{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);
+         overflow:hidden;display:flex;flex-direction:column}
+  .panel-h{padding:11px 16px;border-bottom:1px solid var(--border-soft);font-size:12px;
+           color:var(--muted);display:flex;justify-content:space-between;align-items:center;
+           position:sticky;top:0;background:var(--panel);z-index:5}
+  .list{overflow-y:auto;max-height:calc(100vh - 230px)}
+
+  .item{padding:13px 16px;border-bottom:1px solid var(--border-soft);cursor:pointer;transition:.12s}
+  .item:hover{background:#fafbfc}
+  .item.on{background:var(--accent-soft);border-left:3px solid var(--accent);padding-left:13px}
+  .item-top{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
+  .badge{font-size:10.5px;padding:1px 7px;border-radius:5px;font-weight:600;flex-shrink:0;
+         letter-spacing:.3px}
+  .b-paper{background:#e8efff;color:var(--paper)}
+  .b-method{background:#f2e9ff;color:var(--method)}
+  .b-concept{background:#fdf0dd;color:var(--concept)}
+  .b-domain{background:#dff7f4;color:var(--domain)}
+  .b-note{background:#eef1f5;color:var(--note)}
+  .b-source{background:#fdeaee;color:var(--source)}
+  .item-title{font-weight:600;font-size:13.5px;line-height:1.4;flex:1;
+              overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .item-head{font-size:11.5px;color:var(--faint);margin-bottom:5px;
+             overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .item-snip{font-size:12.5px;color:#4b5563;line-height:1.6;
+             display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .item-meta{font-size:11px;color:var(--faint);margin-top:6px;display:flex;gap:10px;align-items:center}
+  .route{background:#f1f5f9;border-radius:4px;padding:1px 6px}
+  mark{background:#fff3b0;color:inherit;padding:0 1px;border-radius:2px}
+
+  .doc{padding:20px 24px;overflow-y:auto;max-height:calc(100vh - 230px)}
+  .doc h1{font-size:19px;margin:0 0 14px;line-height:1.4;letter-spacing:-.2px}
+  .doc h2{font-size:15px;margin:22px 0 9px;padding-bottom:6px;border-bottom:1px solid var(--border-soft)}
+  .doc h3,.doc h4{font-size:13.5px;margin:16px 0 7px;color:#374151}
+  .doc p{margin:8px 0}
+  .doc ul{margin:8px 0;padding-left:20px}
+  .doc li{margin:3px 0}
+  .doc blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--border);
+                  color:var(--muted);background:#fafafa}
+  .doc code{font-family:var(--mono);font-size:12px;background:#f1f3f5;
+            padding:1px 5px;border-radius:4px}
+  .doc pre.formula{font-family:var(--mono);font-size:11.5px;background:#fafafa;
+                   border:1px solid var(--border-soft);border-radius:7px;
+                   padding:10px 12px;overflow-x:auto;color:#334155;line-height:1.7}
+  .doc table{border-collapse:collapse;width:100%;margin:10px 0;font-size:12.5px}
+  .doc th,.doc td{border:1px solid var(--border);padding:6px 10px;text-align:left;vertical-align:top}
+  .doc th{background:#fafbfc;font-weight:600;color:#374151}
+  .doc a.wiki{color:var(--accent);cursor:pointer;text-decoration:none;
+              border-bottom:1px dashed #bfdbfe}
+  .doc a.wiki:hover{background:var(--accent-soft)}
+  .callout{border-left:3px solid var(--accent);background:var(--accent-soft);
+           padding:9px 14px;border-radius:0 7px 7px 0;margin:10px 0}
+  .callout-t{font-size:11.5px;font-weight:700;color:var(--accent);
+             text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px}
+  .callout-b{font-size:13px}
+
+  .empty{padding:56px 24px;text-align:center;color:var(--faint);font-size:13px;line-height:2}
+  .empty kbd{font-family:var(--mono);background:#f1f3f5;border:1px solid var(--border);
+             border-radius:4px;padding:1px 6px;font-size:11px}
+  .loading{padding:24px;text-align:center;color:var(--faint);font-size:12.5px}
+  .spinner{display:inline-block;width:13px;height:13px;border:2px solid var(--border);
+           border-top-color:var(--accent);border-radius:50%;animation:spin .7s linear infinite;
+           vertical-align:-2px;margin-right:7px}
+  @keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand"><span class="dot"></span>小样本学习 · 科研知识库</div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<div class="searchbar">
+  <div class="searchbox">
+    <span class="ico">⌕</span>
+    <input id="q" placeholder="搜索论文、方法、概念…  例：原型网络 跨域 / 后门攻击 / few-shot ICL" autocomplete="off">
+    <button id="go">检索</button>
+  </div>
+  <div class="filters" id="filters">
+    <span class="chip on" data-type="">全部</span>
+    <span class="chip" data-type="paper">论文</span>
+    <span class="chip" data-type="method">方法</span>
+    <span class="chip" data-type="concept">概念</span>
+    <span class="chip" data-type="domain">领域</span>
+    <span class="sep"></span>
+    <span class="chip" data-family="">全部路线</span>
+    <span class="chip" data-family="Metric-based">度量</span>
+    <span class="chip" data-family="Optimization-based">优化</span>
+    <span class="chip" data-family="Model-based">模型/上下文</span>
+    <span class="chip" data-family="Generation-based">生成</span>
+  </div>
+</div>
+
+<main>
+  <section class="panel">
+    <div class="panel-h"><span id="listTitle">检索结果</span><span id="listCount"></span></div>
+    <div class="list" id="list">
+      <div class="empty">
+        输入关键词开始检索<br>
+        <kbd>回车</kbd> 立即搜索 · <kbd>/</kbd> 聚焦搜索框 · <kbd>Esc</kbd> 清空
+      </div>
+    </div>
+  </section>
+  <section class="panel">
+    <div class="panel-h"><span id="docTitle">文档预览</span><span id="docPath"></span></div>
+    <div class="doc" id="doc">
+      <div class="empty">从左侧选择一条结果查看全文<br><span style="font-size:12px">也可以在 Obsidian 里打开同一份 Markdown</span></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = s => document.querySelector(s);
+const state = { type:'', family:'', q:'', cur:null };
+
+const BADGE = { paper:'论文', method:'方法', concept:'概念', domain:'领域', note:'笔记', source:'源文档', inbox:'收件箱' };
+
+function esc(s){ return s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+
+function highlight(text, tokens){
+  let out = esc(text);
+  (tokens||[]).sort((a,b)=>b.length-a.length).forEach(t=>{
+    if(!t) return;
+    const re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + ')', 'gi');
+    out = out.replace(re, '<mark>$1</mark>');
+  });
+  return out;
+}
+
+async function loadStats(){
+  try{
+    const r = await fetch('/api/stats').then(x=>x.json());
+    const ty = r.by_type.map(([k,v])=>`${BADGE[k]||k} <b>${v}</b>`).join(' · ');
+    $('#stats').innerHTML = `<span>${ty}</span><span>共 <b>${r.docs}</b> 文档 / <b>${r.chunks}</b> 块</span>`;
+  }catch(e){}
+}
+
+let timer = null;
+function doSearch(){
+  clearTimeout(timer);
+  timer = setTimeout(runSearch, 220);
+}
+
+async function runSearch(){
+  const q = $('#q').value.trim();
+  state.q = q;
+  if(!q){
+    $('#list').innerHTML = '<div class="empty">输入关键词开始检索</div>';
+    $('#listCount').textContent = '';
+    return;
+  }
+  $('#list').innerHTML = '<div class="loading"><span class="spinner"></span>检索中…</div>';
+  const p = new URLSearchParams({ q, k: 20 });
+  if(state.type) p.set('type', state.type);
+  if(state.family) p.set('family', state.family);
+
+  try{
+    const r = await fetch('/api/search?' + p.toString()).then(x=>x.json());
+    render(r);
+  }catch(e){
+    $('#list').innerHTML = '<div class="empty">检索失败：' + esc(String(e)) + '</div>';
+  }
+}
+
+function render(r){
+  const list = $('#list');
+  $('#listCount').textContent = r.count ? r.count + ' 条' : '';
+  $('#listTitle').textContent = '「' + r.query + '」的结果';
+  if(!r.count){
+    list.innerHTML = '<div class="empty">没有命中。试试更短的关键词，比如「原型」「后门」。</div>';
+    return;
+  }
+  list.innerHTML = r.results.map((x,i)=>`
+    <div class="item" data-i="${i}" data-path="${esc(x.rel)}">
+      <div class="item-top">
+        <span class="badge b-${x.type}">${BADGE[x.type]||x.type}</span>
+        <span class="item-title">${esc(x.title)}</span>
+      </div>
+      ${x.heading ? `<div class="item-head">§ ${esc(x.heading)}</div>` : ''}
+      <div class="item-snip">${highlight(x.snippet, x.tokens)}</div>
+      <div class="item-meta">
+        <span class="route">${x.matched_by.join(' + ') || '命中'}</span>
+        <span>${x.score.toFixed(4)}</span>
+      </div>
+    </div>`).join('');
+
+  [...list.querySelectorAll('.item')].forEach(el=>{
+    el.onclick = () => openDoc(el.dataset.path, el);
+  });
+}
+
+async function openDoc(rel, el){
+  if(state.cur === rel) return;
+  state.cur = rel;
+  document.querySelectorAll('.item').forEach(e=>e.classList.remove('on'));
+  if(el) el.classList.add('on');
+
+  $('#doc').innerHTML = '<div class="loading"><span class="spinner"></span>加载中…</div>';
+  try{
+    const r = await fetch('/api/doc?path=' + encodeURIComponent(rel)).then(x=>x.json());
+    if(r.error){ $('#doc').innerHTML = '<div class="empty">无法打开：' + esc(r.error) + '</div>'; return; }
+    $('#docTitle').textContent = r.frontmatter.title || rel.split('/').pop();
+    $('#docPath').textContent = rel;
+    $('#doc').innerHTML = r.html;
+    $('#doc').scrollTop = 0;
+    // wiki 链接 -> 触发搜索
+    $('#doc').querySelectorAll('a.wiki').forEach(a=>{
+      a.onclick = () => { $('#q').value = a.dataset.q; state.cur=null; runSearch(); };
+    });
+  }catch(e){
+    $('#doc').innerHTML = '<div class="empty">加载失败</div>';
+  }
+}
+
+$('#go').onclick = runSearch;
+$('#q').addEventListener('input', doSearch);
+$('#q').addEventListener('keydown', e=>{
+  if(e.key === 'Enter'){ clearTimeout(timer); runSearch(); }
+  if(e.key === 'Escape'){ $('#q').value = ''; runSearch(); }
+});
+document.addEventListener('keydown', e=>{
+  if(e.key === '/' && document.activeElement !== $('#q')){ e.preventDefault(); $('#q').focus(); }
+});
+
+document.querySelectorAll('#filters .chip').forEach(c=>{
+  c.onclick = () => {
+    if(c.dataset.type !== undefined && c.dataset.type !== null && 'type' in c.dataset){
+      state.type = c.dataset.type;
+      document.querySelectorAll('#filters .chip[data-type]').forEach(x=>x.classList.remove('on'));
+    } else {
+      state.family = c.dataset.family;
+      document.querySelectorAll('#filters .chip[data-family]').forEach(x=>x.classList.remove('on'));
+    }
+    c.classList.add('on');
+    if($('#q').value.trim()) runSearch();
+  };
+});
+
+loadStats();
+const initQ = new URLSearchParams(location.search).get('q');
+if(initQ){ $('#q').value = initQ; runSearch(); } else { $('#q').focus(); }
+</script>
+</body>
+</html>

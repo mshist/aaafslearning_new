@@ -1,0 +1,69 @@
+[
+  {
+    "batch": "2026-11-29 17:59",
+    "items": [
+      {
+        "no": 76,
+        "card": "076 Conditional Prompt Learning",
+        "title": "Conditional Prompt Learning for Vision-Language Models",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Model-based",
+        "year": 2022,
+        "text_chars": 61446,
+        "attachment": "_attachments/收件箱/2203.05557v2.pdf",
+        "error": ""
+      },
+      {
+        "no": 77,
+        "card": "077 Tip-Adapter Training-free Adaption of CLIP",
+        "title": "Tip-Adapter: Training-free Adaption of CLIP",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Optimization-based",
+        "year": 2022,
+        "text_chars": 58416,
+        "attachment": "_attachments/收件箱/2207.09519v1.pdf",
+        "error": ""
+      },
+      {
+        "no": 78,
+        "card": "078 MaPLe Multi-modal Prompt Learning",
+        "title": "MaPLe: Multi-modal Prompt Learning",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Model-based",
+        "year": 2022,
+        "text_chars": 56397,
+        "attachment": "_attachments/收件箱/2210.03117v3.pdf",
+        "error": ""
+      },
+      {
+        "no": 79,
+        "card": "079 Learning to Prompt for Vision-Language",
+        "title": "Learning to Prompt for Vision-Language Models",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Model-based",
+        "year": 2021,
+        "text_chars": 49933,
+        "attachment": "_attachments/收件箱/EBSCO-FullText-11_29_2026.pdf",
+        "error": ""
+      },
+      {
+        "no": 80,
+        "card": "080 ProKeR A Kernel Perspective on Few-Shot",
+        "title": "ProKeR: A Kernel Perspective on Few-Shot Adaptation of Large Vision-Language Models",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Optimization-based",
+        "year": 2022,
+        "text_chars": 55125,
+        "attachment": "_attachments/收件箱/ProKeR_A_Kernel_Perspective_on_Few-Shot_Adaptation_of_Large_Vision-Language_Models.pdf",
+        "error": ""
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
+]

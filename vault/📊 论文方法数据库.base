@@ -1,0 +1,70 @@
+filters:
+  and:
+    - type == "paper"
+    - '!file.inFolder("_templates")'
+properties:
+  note.year:
+    displayName: 年份
+  note.method_family:
+    displayName: 技术路线
+  note.application:
+    displayName: 应用领域
+  note.read_status:
+    displayName: 阅读状态
+  note.rating:
+    displayName: 评分
+  note.core_method:
+    displayName: 一句话方法
+  note.key_finding:
+    displayName: 核心结论
+  note.evidence_tier:
+    displayName: 证据层级
+views:
+  - type: table
+    name: 全部论文
+    order:
+      - file.name
+      - year
+      - method_family
+      - application
+      - read_status
+      - rating
+      - core_method
+      - key_finding
+      - evidence_tier
+    sort: []
+    columnSize:
+      note.year: 111
+      note.application: 120
+  - type: table
+    name: 按路线分组
+    groupBy:
+      property: method_family
+      direction: ASC
+    order:
+      - file.name
+      - year
+      - application
+      - read_status
+      - rating
+      - core_method
+  - type: kanban
+    name: 阅读看板
+    groupBy:
+      property: read_status
+      direction: ASC
+    groupOrder:
+      - 未读
+      - 在读
+      - 读完
+      - 
+  - type: table
+    name: 待读清单
+    filters:
+      and:
+        - read_status != "读完"
+    order:
+      - file.name
+      - method_family
+      - application
+      - rating

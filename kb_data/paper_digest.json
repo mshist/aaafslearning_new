@@ -1,0 +1,1340 @@
+[
+  {
+    "no": 1,
+    "title": "A Programming Paradigm for Spatiotemporal Composability",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2608.25512)",
+    "src": "科研/小样本文献每天一读/2608.25512v1.pdf",
+    "abstract": "Modern software—from plugin systems to self-evolving agent harnesses—increasingly requires dynamic composition, yet its formal foundations remain underdeveloped. We identify two orthogonal dimensions of the problem: temporal composability, the ability to completely revert a component’s side effects upon removal, and spatial composability, the ability to declare and reactively manage inter-component dependencies. We address the two dimensions by lifting classical effect and coeffect concepts to runtime mechanisms. In particular, we formalize revertible effects, in which every context transformation carries an inverse that the runtime holds, establishing temporal composability local to one component. We formalize reactive coeffects, in which every cont",
+    "limits": "The formal model and implementation presented in the preceding sections introduce a programming paradigm for dynamic composability. This section examines how the paradigm extends to broader engineering concerns, and discusses the design tensions and open prob lems.",
+    "conclusion": "□ The sequence itself deserves a reification. An effect iterator performs it one effect at a time, each of whose iterations yields the modified context, an inverse, and a continuation: Definition 17. Define the effect iterator ℑΓ and witnessed effect iterator ℑ∗ Γ as the following recursive types: ℑΓ ≔𝜇ℑ. Γ →Γ × (Γ →Γ) × 𝖬𝖺𝗒𝖻𝖾(ℑ) ℑ∗ Γ ≔𝜇ℑ. (𝑒: Γ →Γ × (Γ →Γ) × 𝖬𝖺𝗒𝖻𝖾(ℑ)) × ((𝛾: Γ) →(𝛿: Γ) →(𝑔: Γ →Γ) →(𝑜: 𝖬𝖺𝗒𝖻𝖾(ℑ)) →((𝛿, 𝑔, 𝑜) = 𝑒(𝛾) →𝑔(𝛿) = 𝛾)) (17) where 𝑒(𝛾) yields a triple (𝛿, 𝑔, 𝑜) representing: • 𝛿 is the new context; • 𝑔 is the inverse function of the current effect; • 𝑜 indicates the continuation: ‣ 𝖭𝗈𝗍𝗁𝗂𝗇𝗀 ",
+    "settings": {
+      "datasets": [
+        "AwA",
+        "Places",
+        "VOC"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "CLIP",
+        "GPT"
+      ]
+    }
+  },
+  {
+    "no": 2,
+    "title": "以概率视角看微积分问题",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "中文期刊/会议",
+    "src": "科研/小样本文献每天一读/以概率视角看微积分问题.pdf",
+    "abstract": "］从概率视角出发，通过构造适当的概率模型，综合运用随机变量的分布性质、概率不等式与极 限定理，对组合恒等式、不等式推导、无穷级数求和、数列极限计算及函数逼近等微积分相关问题进行探讨， 展示了跨学科方法在数学分析中的简洁性与统一性，凸显了概率论在理解和解决微积分问题中的独特优势． ［",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 3,
+    "title": "基于BP-DFO Faster R-CNN的工业产品小样本表面缺陷检测模型",
+    "year": 2020,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2003.06957)",
+    "src": "科研/小样本文献每天一读/基于BP-DFO Faster R-CNN的工业产品小样本表面缺陷检测模型.epub",
+    "abstract": "在现代工业产品的生产中，目标缺陷检测技术面临诸多挑战，如提取的共享特征不平衡、特征通道权重分配不精确和缺陷检测精度较低等问题。针对上述问题，提出一种BP-DFO Faster R-CNN缺陷检测模型。该模型在目标金字塔结构后引入平衡金字塔机制，并在此基础上增加动态特征优化架构。不仅解决了共享特征不平衡的问题，还实现了全局上下文信息和局部细节特征的高效融合，从而克服传统通道注意力机制因忽视局部信息而导致的特征权重分配不准确的问题。最后，对区域生成网络(Region Proposal Network, RPN)进行了改进，在其头部集成轻量级通道优化器，显著增强区域生成网络对不同特征和尺度通道的选择能力，从而优化缺陷检测任务的性能。在NEU-DET、PCB、GC10-DET缺陷数据集上进行对比实验，在5-way 5-shot的训练策略中分别取得了31.0%、22.1%和21.8%的平均精度，在5-way 10-shot的训练策略中分别取得了50.2%、35.5%和31.5%的平均精度，均优于其他对比模型。",
+    "limits": "标签 训练样本数 测试样本数 1 龟裂 crazing 554 135 2 夹杂物 inclusion 767 140 3 斑块 patches 741 244 4 凹坑表面 pitted_surface K 87 5 卷积鳞片 rolled-in_scale K 131 6 划痕 scratches K 115 表 2 PCB数据集划分 序号 缺陷类别 标签 训练样本数 测试样本数 1 漏孔 missing_hole 406 91 2 鼠咬 mouse_bite 411 81 3 开路 open_circuit 404 78 4 短路 short K 125 5 假铜 spurious_copper K 116 6 毛刺 spur K 106 表 3 GC 10- DET数据集划分 序号 缺陷类别 标签 训练样本数 测试样本数 1 焊缝 Welding_line K 370 2 冲孔 Punching 246 293 3 轧坑 Rolled_pit K 29 4 水斑 Water_spot K 164 5 新月形缝隙 Crescent_gap 183 179 6 油斑 Oil_spot 476 123 7 夹杂物 Inclusion 261 111 8 丝斑 Silk_spot K 391 9 腰部折痕 Waist_folding K 71 10 折痕 Crease 46 30",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "AwA"
+      ],
+      "setting": "5-way 5-shot",
+      "backbones": [
+        "ViT",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 4,
+    "title": "大模型参数高效微调方法综述技术趋势与挑战",
+    "year": 2024,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2403.14608)",
+    "src": "科研/小样本文献每天一读/大模型参数高效微调方法综述技术趋势与挑战.pdf",
+    "abstract": "Large-scale pre-trained models have demonstrated remarkable capabilities in various fields such as natur- al language processing. To better adapt these models to downstream tasks, fine-tuning these models is a commonly adopted approach. However, full fine-tuning faces severe challenges, including high computational costs and sub- stantial storage requirements. Parameter-efficient fine-tuning (PEFT) addresses these issues by updating only a minimal number of parameters, thereby reducing overhead while preserving model performance. This survey provides a systematic review of the mainstream methodologies in the PEFT field. First, we categorize existing meth- ods into four major paradigms: Additive, selective, reparameterized, and hybrid, offering an in-",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "ImageNet",
+        "AwA",
+        "COCO",
+        "Pascal",
+        "VOC"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "CLIP",
+        "BERT",
+        "GPT"
+      ]
+    }
+  },
+  {
+    "no": 5,
+    "title": "Matching Networks for One Shot Learning",
+    "year": 2016,
+    "family": "Model-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1606.04080)",
+    "src": "科研/第一周/1606.04080v2.pdf",
+    "abstract": "Learning from a few examples remains a key challenge in machine learning. Despite recent advances in important domains such as vision and language, the standard supervised deep learning paradigm does not offer a satisfactory solution for learning new concepts rapidly from little data. In this work, we employ ideas from metric learning based on deep neural features and from recent advances that augment neural networks with external memories. Our framework learns a network that maps a small labelled support set and an unlabelled example to its label, obviating the need for ﬁne-tuning to adapt to new class types. We then deﬁne one-shot learning problems on vision (using Omniglot, ImageNet) and language tasks. Our algorithm improves one-shot accuracy on ",
+    "limits": "",
+    "conclusion": "In this paper we introduced Matching Networks, a new neural architecture that, by way of its corresponding training regime, is capable of state-of-the-art performance on a variety of one-shot classiﬁcation tasks. There are a few key insights in this work. Firstly, one-shot learning is much easier if you train the network to do one-shot learning. Secondly, non-parametric structures in a neural network make it easier for networks to remember and adapt to new training sets in the same tasks. Combining these observations together yields Matching Networks. Further, we have deﬁned new one-shot tasks on ImageNet, a redu",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "Omniglot",
+        "CUB",
+        "AwA",
+        "COCO"
+      ],
+      "setting": "5-way 1-shot",
+      "backbones": [
+        "ViT"
+      ]
+    }
+  },
+  {
+    "no": 11,
+    "title": "Prompt, Generate, Then Cache: Cascade of Foundation Models Makes Strong Few-Shot Learners",
+    "year": 2023,
+    "family": "Generation-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2303.08129)",
+    "src": "科研/第一周/Prompt_Generate_Then_Cache_Cascade_of_Foundation_Models_Makes_Strong_Few-Shot_Learners zh-Hans.pdf",
+    "abstract": "在低数据量条件下进行视觉识别，需要深度神经网络从有限的训练 样本中学习泛化表征。最近，基于CLIP的方法已 GPT-3 CLIP DINO DALL-E a 照片 的 a 狗。 一 张 照片 一 张 一 张 狗。 所示，得益于对比性语言-图像预训练，该模型展现出了令人鼓 舞的少样本学习性能。随后，我们提出了一个问题：是否可以 将更多样化的预训练知识进行级联，以进一步辅助少样本表征 学习？本文提出了一种名为CaFo的“基础模型级联”（Cascade of Foundation models），该模型融合了各种预训练范式中多样化 的先验知识，以实现更优的少样本学习。 我们的 CaFo 融合了 CLIP 的语言对比知识、DINO 的视觉对比知识以及 DALL-E 的 视觉- 语言生成知识 语言对比性知识 视觉对比性知识 视觉生成性知识 生成式知识，以及GPT-3的语言生成式知识。具体而言，CaFo 的工作原理是“提示、生成、缓存”。首先，我们利用GPT-3生成 文本输入，为CLIP提供富含下游语言语义的提示。随后，通过 DALL-E生成合成图像，从而在无需人工干预的情况下扩展少样 本训练数据。 最后，我们引入了一个可学习的缓存模型，以自 适应地融合 CLIP 和 DINO 的预测结果。通过这种协作，CaFo 能够充分释放不同预训练方法的潜力，并将其统一起来，在少 样本分类任务中取得最先进水平。代码可在 https://github.com/ZrrSkywalker/CaFo 获取。 1.",
+    "limits": "",
+    "conclusion": "我们提出 CaFo，这是一个由基础模型级联而成的系统，它能够整合 来自不同预训练的多样化知识，并遵循“提示、生成、缓存”的处理流程。 我们首先引入生成式语言模型 GPT-3，为 CLIP 提供更多语义丰富的文本 提示，并采用 DALL-E 来扩充少样本训练数据。随后，通过统一的缓存 模型将 DINO 与 CLIP 自适应地融合。通过这种协作，CaFo 在 11 个数据 集上实现了少样本学习的最新最先进性能。 尽管 CaFo 已将四种预训练方 法统一起来，但我们未来的研究方向将侧重于整合更多现有的预训练知识 ，例如掩码生成 MAE [32]、3D 对比式 CrossPoint [1] 以及 3D 生成式 I2P- MAE [80]。 致谢。本项目部分资金由中国国家重点研发计划项目 2022ZD0161100、 香港创新科技署（ITC）“InnoHK”计划下的感知与交互智能中心（CPII） 有限公司、香港研究资助局（RGC）一般研究基金项目 14204021、 中国 国家自然科学基金（项目编号：62206272）以及上海市科学技术委员会（ 项目编号：21DZ1100100）。李红生是“InnoHK”计划下CPII的首席研究员 。",
+    "settings": {
+      "datasets": [
+        "ImageNet",
+        "AwA",
+        "Stanford",
+        "EuroSAT",
+        "Cars",
+        "COCO"
+      ],
+      "setting": "",
+      "backbones": [
+        "ResNet-50",
+        "ViT",
+        "CLIP",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 12,
+    "title": "（中译）Prompt_Generate_Then_Cache_Cascade_of_Foundation_Models_Makes_Strong_Few-Shot_Learners的全文翻译",
+    "year": 2023,
+    "family": "Generation-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2303.08129)",
+    "src": "科研/第一周/Prompt_Generate_Then_Cache_Cascade_of_Foundation_Models_Makes_Strong_Few-Shot_Learners的全文翻译.pdf",
+    "abstract": "低数据状态下的视觉识别需要深度神经网络从有限 的训练样本中学习广义表示。近年来，基于clip的方法 得益于对比语言-图像预训练，显示出了良好的少镜头 性能。然后，我们提出疑问，是否可以将更多样化的预 训练知识级联以进一步帮助少镜头表示学习。在本文 中，我们提出了CaFo，这是一种基础级联模型，它结合 了各种预训练范式的不同先验知识，以实现更好的 少量学习。我们的CaFo结合了CLIP的语言对比知识、 DINO的视觉对比知识、DALL-E的视觉生成知识和 GPT-3的语言生成知识。具体来说，CaFo的工作方式 是“提示，生成，然后缓存”。首先，我们利用GPT-3生成 文本输入，以提示具有丰富下游语言语义的CLIP。然 后，我们通过DALL-E生成合成图像，在不需要任何人 力的情况下扩展少量的训练数据。最后，我们引入了 一个可学习的缓存模型来自适应混合CLIP和DINO 的预测结果。通过这种协作，CaFo可以充分释放不同 预训练方法的潜力，并将它们统一起来，进行最先进 的少镜头分类。代码可从https://github.com/ZrrSkywalk er/CaFo获得。 1. 简介 卷积神经网络[44]和变压器[68]在具有丰富数据 集[15]的广泛视觉任务上取得了巨大成功。相反， 对于一些数据不足和资源有限的场景，few-shot学习 [63,70]也成为研究热点，其中net- * Equal contribution. †Corresponding author 图1。CaFo的级联范式。我们自适应地整合了来自四种预训练方法的 知识，并实现了强大的少射学习者。 作品被限制从有限的带有注释的图像中学习。在这 一领域已经提出了许多先前的工作，通过元学习[20, 71]、度量学习[74]和数据增强[3",
+    "limits": "",
+    "conclusion": "我们提出了CaFo，这是一系列基础模型，可以理解来自不 同预训练的各种知识，并遵循“提示，生成，然后缓存”的流 程。我们首先结合生成语言模型GPT-3，用更多的语义文本提 示CLIP，并采用DALL-E扩展少量的训练数据。然后，我们通 过统一的缓存模型自适应融合DINO和CLIP。通过合作，CaFo 在11个数据集上实现了最先进的少镜头学习性能。虽然CaFo已 经统一了四种类型的预训练，但我们未来的方向将集中于整合 更多现有的预训练知识，例如掩模生成MAE[32]、3d对比 CrossPoint[1]和3d生成I2P-MAE[80]。 致谢。本项目由中国国家重点研发计划项目2022ZD0161100、 创新科技署创新香港感知与交互智能研究中心(CPII)有限公司、 香港研资局一般研究基金项目14204021、国家自然科学基金(批 准号:62206272)、上海市科学技术委员会(批准号:21DZ1100100) 资助。李宏生是创新香港CPII的PI。 授权许可使用 limited to: Yanshan University. Downloaded on August 18,2026 at 00:36:54 UTC from IEEE Xplore. Restrictions apply. 15218",
+    "settings": {
+      "datasets": [
+        "ImageNet",
+        "AwA",
+        "Stanford",
+        "EuroSAT",
+        "Cars",
+        "Pascal"
+      ],
+      "setting": "",
+      "backbones": [
+        "ResNet-50",
+        "ViT",
+        "CLIP",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 13,
+    "title": "碳化硅外延层厚度的红外干涉测量",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/paper (1).docx",
+    "abstract": "红外干涉法是外延层厚度测量中唯一兼具无损伤、非接触、高精度的测量手段。本文以碳化硅 (SiC) 外延层的红外干涉光谱为对象，建立” 双光束干涉—多光束干涉” 统一的薄膜干涉测厚模型，设计基 于峰位共振序次拟合的稳健算法，并针对硅 (Si) 与碳化硅两种衬底材料完成了厚度反演与可靠性分 析。 针对问题一：依据薄膜光学干涉原理，由外延层上下两界面 的两次反射光束建立光程差为 ∆ = 2n d cos θ 的双光束干涉模型，得到反射率 R(σ) = A(σ) + B(σ) cos 4πn (σ)dσ cos θ 。推导出 ( ) 2 2 2 2 干涉极值满足共振条件 2n dσ cos θ = m (m ∈ Z)，从而给出厚度公式 d = ，并计入折 1 cos 2 2 2n2 θ2∆σ √ 射率色散 n (σ) 与入射角引起的 cos θ = 1 − sin θ /n 修正。 2 2 针对问题二2：设计了” 数据预处理 (剔2 除 SiC 的 7901–9920 cm 强反射 reststrahlen 带、Savitzky– −1 Golay 平滑)→ 极值 (峰位) 自动识别 → 共振级次 m 对光学波数 n(σ)σ 线性回归 → 由斜率反演厚 度 d” 的完整算法。对同一 SiC 晶 圆在 10 、15 两入射角的实测谱 (附件 1、附件 2) 计算，分别得 ◦ ◦ 到 d = 7.85 µm、d = 7.78 µm，两角结 果高度一致 (相 对偏差 0.9%)。为挖掘光谱全部信 息，进一 步 建1立全光谱相位回2 归联合反演：对带通归一化振荡信 号经 Hilbert 变换解缠总相 位，对光学相 位 X = 4πn σ cos θ 全谱回归得 d = 7.87、7.87 µm(利用全部 5700",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 14,
+    "title": "paper_排版优化版",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文献",
+    "src": "科研/第一周/paper_排版优化版 (1).pdf",
+    "abstract": "红外干涉法是外延层厚度测量中唯一兼具无损伤、非接触、高精度的测量手段。本文以碳 化硅 (SiC) 外延层的红外干涉光谱为对象， 建立” 双光束干涉—多光束干涉” 统一的薄膜干涉 测厚模型， 设计基 于峰位共振序次拟合的稳健算法，并针对硅 (Si) 与碳化硅两种衬底材料完 成了厚度反演与可靠性分 析。 针对问题一：依据薄膜光学干涉原理， 由外延层上下两界面的两次反射光束建立光程 差为 ∆ = 2n2 d cos θ2 的双光束干涉模型，得到反射率 R(σ) = A(σ) + B(σ) cos ( 4πn2 (σ)dσ cos θ2 )。推导出 干涉极值满足共振条件 2n2 dσ cos θ2 = m (m Z) ∈ ，从而给出厚度公式 并计入折 射率色散 n2 (σ) 与入射角引起的 cos θ2 = √ 修正。 针对问题二：设计了” 数据预处理 (剔除 SiC 的 790–990 cm −1 强反射 reststrahlen 带、Savitzky– Golay 平滑)→ 极值 (峰位) 自动识别 → 共振级次 m 对光学波数 n(σ)σ 线性回归 → 由斜率反演厚 度 d ” 的完整算法。对同一 SiC 晶圆在 10◦ 、15◦ 两入射角的实测谱 (附件 1、附件 2) 计算，分别得 到 d1 = 7.85 µm、d2 = 7.78 µm，两角结果高度一致 (相对偏差 0.9%)。为挖掘光谱全部信息，进一 步建立全光谱相位回归联合反演：对带通归一化振荡信号 经 Hilbert 变换解缠总相位，对光学相位 X = 4πn2 σ cos θ2 全谱回归得 d = 7.87、7.87 µm(利 用全部 5700 个采样点， R2 > 0.998)，与峰位序 次法互验偏差 < 0.3%；再以贝叶斯框架给",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 17,
+    "title": "人脸识别中的特征提取与度量学习算法研究",
+    "year": null,
+    "family": "",
+    "cat": "paper",
+    "kind": "CNKI 文献（CAJ 原件，未抽文本）",
+    "venue": "CNKI 文献（CAJ 原件，未抽文本）",
+    "src": "科研/第一周/人脸识别中的特征提取与度量学习算法研究_易军.caj",
+    "abstract": "",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 18,
+    "title": "优化版_智慧烧结低碳排放的过程调控数学模型",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文献",
+    "src": "科研/第一周/优化版_智慧烧结低碳排放的过程调控数学模型 (1)(1).pdf",
+    "abstract": "本文围绕烧结烟气CO 减排需求，构建” 物理结构辨识→多尺度热状态预测→残差解耦 CO 预测→可信域多目标协同优化” 四级递进模型体系。 数据预处理与结构辨识阶段，提出联合统计异常检测、局部Hampel 滤波与变化率一致性 的三层质量判别方法，精准识别21 个测量质量异常点。通过逐点比对与相关矩阵分析，发现 4#=5#、6#=7#、8#=9#、10#=11#、12#=13#、14#=15# 风箱负压在全部2442 个样本 上逐点完全相同，将表观18 维控制变量压缩为12 维真实独立控制量，为后续优化提供工程可 行的决策空间。 问题一（多尺度热状态预测），采用共享XGBoost 框架联合建模18 个风箱，将风箱编 号与规格组作为输入特征，使训练样本量扩大18 倍。构造多尺度分布时滞特征集合与温度惯 性、负压差分、空间邻域特征。在严格时间外推测试中，2s/10s/20s/60s 预测的决定系数分别达 0.9983/0.9764/0.9674/0.9614，较持续性基准RMSE 降低21.5%（20s），且1–15# 风箱R² 稳 定在0.94 以上。 问题二（残差解耦CO 预测），提出” 预测CO 偏离值” 创新策略——将目标变量从CO 绝 对值转换为相对历史5 步均值的偏离量，一阶自相关系数由0.80 降至0.04（降幅95%），彻底剥 离CO 序列的强自相关惯性，迫使模型学习风箱参数的因果驱动规律而非” 上一时刻CO 是多 少”。进一步构建多尺度分布时滞特征体系（非单一时滞），融合Ridge+XGBoost 组合模型。配 准后20s 平均CO 预测R²=0.5430，RMSE=327.81 mg/m³，较持续性基准下降22.3%。SHAP 可解释性分析验证了配准后特征重要性从中部风箱物理参数回归",
+    "limits": "",
+    "conclusion": "本文基于2442 条高频烧结工业时序数据，完成了从物理结构辨识→多尺度热状态预测→ 残差解耦CO 预测→可信域多目标协同优化的完整建模。主要结论如下：",
+    "settings": {
+      "datasets": [
+        "CUB"
+      ],
+      "setting": "",
+      "backbones": [
+        "CLIP"
+      ]
+    }
+  },
+  {
+    "no": 19,
+    "title": "板凳龙盘入盘出运动的完整运动学建模与多目标优化决策",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/优化版_板凳龙论文.docx",
+    "abstract": "本文针对2024年CUMCM-A题——223节板凳龙沿等距螺线盘入/盘出的运动学问题，构建了包含递推求解、碰撞检测、参数优化、路径设计与速度控制的五层模型体系。(1)运动学模型：基于阿基米德螺线弧长参数化与牛顿迭代法，建立龙头—龙身的逐节递推求解框架，223次递推累积约束误差<10-13m，精度达微米量级。利用隐函数求导的链式法则推导速度传递关系，发现\"速度放大比仅取决于几何位置\"的核心规律，内圈速度可达龙头的6.8倍。(2)碰撞模型：采用分离轴定理(SAT)和空间哈希网格加速（O(n2→O(n)），粗扫描结合二分法以10-8s精度定位碰撞时刻。(3)优化模型：最小螺距给出解析解pmin=0.28125m，经二分搜索与PSO验证一致；S形调头路径采用SLSQP优化获得最小弧长构型。(4)速度决策：基于速度比不变性原理，通过三分法求解最大安全速度。(5)敏感度分析表明：孔心距和龙身板长为关键公差（±2mm→碰撞±50s漂移），工程意义重大。",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "CLIP"
+      ]
+    }
+  },
+  {
+    "no": 22,
+    "title": "2026 全国大学生数学建模竞赛",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/国一冲刺方案.docx",
+    "abstract": "、正文、表格、图像中的数值互相印证），关键结论有理论依据或数值验证。 ④ 验证多元：不仅给出结果，还有敏感性分析、对比实验、鲁棒性测试、消融实验等多种验证手段。 ⑤ 图表精美：图表数量充足（15 张以上）、类型多样（曲线、热力图、雷达图、桑基图、箱线图等）、标注清晰、配色专业。 ⑥ 写作规范：摘要精炼、符号规范、参考文献格式正确、公式编号连贵、图表有图题和引用。 1.3 当前论文与国一的差距定量分析 将当前论文与国一标杆逐项对比，可以清晰看到差距与提升空间。下表将每个维度的当前得分、国一要求、差距与提升难度进行量化，为后续的改进优先级提供依据。 第二章 达到国一的六大改进方向 基于",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 23,
+    "title": "基于元学习的小样本漏洞检测模型",
+    "year": 2025,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "中文期刊/会议",
+    "src": "科研/第一周/基于元学习的小样本漏洞检测模型_李师淼.pdf",
+    "abstract": ": Aiming at the problem of insufficient generalization of traditional vulnerability detection models in real open source software code，this paper proposes a Few-Shot vulnerability detection model MetaFSVD based on meta - learning. The model uses grammatical feature extraction and semantic enhanced vulnerability slicing representation，combined with CodeBERT - based learner and two- layer MAML meta - learning framework to achieve cross- feature interaction modeling，thereby improving the detection ability of different types of vulnerabilities. In this paper ，the public dataset NVD is used to construct different types of vulnerability slice datasets，and multi - angle ablation and comparison experiments are carried out. The experimental results show that ",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": [
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 24,
+    "title": "基于图的元学习的小样本虚假评论检测算法",
+    "year": 2024,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2002.07366)",
+    "src": "科研/第一周/基于图的元学习的小样本虚假评论检测算法_陈卓.pdf",
+    "abstract": "Graph-based fake review detection primarily faces the notoriously challenge of effectively aggregating neighbor information from different relations particularly in an attributed graph with only a limited number of labeled positive samples. The goal is to enhance the sensitivity of graph representation learning to anomalous nodes and improve its generalization capability. To address this challenge, we propose a meta-learning-based multi-information fusion graph difference network (Meta-MGDN). By innovatively constructing a multi-view partitioning and multi- information fusion module, the structural and attribute information of users, items, and rating relationships are fully explored to enable the network to capture multi-faceted information and unco",
+    "limits": "",
+    "conclusion": "针对虚假评论检测任务中普遍存在的样本标记 稀缺问题，本文提出一种基于元学习框架的解决方 案，旨在有效缓解因样本不足导致的训练困难问题， 增强模型在小样本场景下的泛化能力。通过在公开 评论数据集上进行的实验验证了本文所提模型在虚 假评论检测任务上的优越性能。未来研究工作将聚 焦于进一步完善语言特征的识别，探索如何更全面 地整合评论相关的异质信息，如时序信息等，进一步 提升虚假评论检测模型的性能与准确性。 参 考 文 献 Ott M, Cardie C, Hancock J. Estimating the prevalence of deception in online review communities[C]//Proc of the 21st Int Conf on World Wide Web. New York: ACM, 2012: 201-210 ［1］ López V, Río S D, Benítez J M, et al. Cost-sensitive linguistic fuzzy rule based classification systems under the MapReduce framework for imbalanced big data[J]. Fuzzy Sets & Systems, 2015, 258: 5-38 ［2］ Chen Bo, Zhang Jing, Zhang ",
+    "settings": {
+      "datasets": [
+        "AwA"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 27,
+    "title": "基于小样本数据增强的科技文档不平衡分类研究",
+    "year": 2022,
+    "family": "Generation-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文献",
+    "src": "科研/第一周/基于小样本数据增强的科技文档不平衡分类研究_黄金凤.pdf",
+    "abstract": "科学技术的飞速发展衍生出海量的科技文档，其有效管理与查询依赖于准确的文档自动化分类。然而， 由于学科门类众多且发展各异，导致相关文档数量存在严重的不平衡现象，削弱了分类技术的有效性。虽然相 关研究证实预训练语言模型在文本分类任务上能够取得很好的效果，但由于科技文档较强的领域性导致通用预 训练模型难以取得良好效果。更重要的是，不同领域积累的文档数量存在显著差异，其不平衡分类问题仍未完 善解决。针对上述问题，本文通过引入和改进多种数据增强策略，提升了小样本类别的数据多样性与分类鲁棒 性，进而通过多组实验讨论了不同预训练模型下数据增强策略的最佳组合方式。结果显示，本文所提出的技术 框架能够有效提升科技文档不平衡分类任务的精度，从而为实现科技文档自动化分类及智能应用奠定了基础。",
+    "limits": "５．１ 数据集介绍 本文采用“人邮杯”有关测评的图书分类数据 集近似科技文档数据，并通过分层抽样将原始数据 集按照１８∶１∶１的比例划分为训练集、验证集和测 试集，三部分分别包含９２５４９条、５１４２条和５１４１ 条记录。整体文本长度分布如图３所示，其中标题 平均长度约为１３，摘要平均长度约为２４０。样本类 别总共２２类，其分布如图４所示，可以看到数据存 在严重的分布不平衡问题。例如，其中Ｔ类书籍 在训练集中占比超过３０％，而Ｓ类书籍在训练集 中仅有１３条。为进一步提升数据质量，我们对数 据进行了简单的清洗，去除了数据集中存在的特殊 字符、重复字符等。 !\"\"\" \" #\"\"\" $\"\"\" %\"\"\" &\"\"\"\" &!\"\"\" 文本长度 !' !\" &' &\" ' \" 密度(&\")# 训练集 验证集 测试集 图３ 文本长度分布 ! \" # $ % & ' ( ) * + , - . / 0 1 2 3 4 5 6 类别标签 78 9: 98 ;: ;8 : 8 样本计数<;87 图４ 数据类别分布 ５．２ 实验设置 本次实验所使用的预训练语言模型均来自 ＨｕｇｇｉｎｇＦａｃｅ资源库，训练中使用的显卡型号为 ＮＶＩＤＩＡＧｅＦｏｒｃｅＲＴＸ３０９０。具体的参数设置如 下：对于一般的预训练语言模型，ｍａｘ＿ｌｅｎ设为 ２００，对于长文本语言模型ｌｏｎｇｆｏｒｍｅｒ，ｍａｘ＿ｌｅｎ设为 ４５６，学习率设为２ｅ４，ｂａｔｃｈ＿ｓｉｚｅ设为３２，ｄｒｏｐｏｕｔ 设为０．１，ｅｐｏｃｈ设为２０，混类增强方法中的γ设 为０．２５，ＲＤｒｏｐ方法中的α设为１，ＬＦＭＥ方法中的 温度超参数Ｔ设置为２，知识蒸馏的阈值超参数β 设置为０．８。在训练ＬＦＭＥ中的统一模型时，过采 样小样本类别，使用类别独立的采样方式。 在实验",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 28,
+    "title": "基于度量元学习的小样本绝缘子缺陷图像分类",
+    "year": null,
+    "family": "",
+    "cat": "paper",
+    "kind": "CNKI 文献（CAJ 原件，未抽文本）",
+    "venue": "CNKI 文献（CAJ 原件，未抽文本）",
+    "src": "科研/第一周/基于度量元学习的小样本绝缘子缺陷图像分类_王宇聪.caj",
+    "abstract": "",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 29,
+    "title": "基于度量学习的小样本零器件表面缺陷检测",
+    "year": null,
+    "family": "",
+    "cat": "paper",
+    "kind": "CNKI 文献（CAJ 原件，未抽文本）",
+    "venue": "CNKI 文献（CAJ 原件，未抽文本）",
+    "src": "科研/第一周/基于度量学习的小样本零器件表面缺陷检测_于重重.caj",
+    "abstract": "",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 30,
+    "title": "基于度量的小样本分类方法研究综述",
+    "year": 2021,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "中文期刊/会议",
+    "src": "科研/第一周/基于度量的小样本分类方法研究综述.pdf",
+    "abstract": "Few-shot learning aims to make machines recognize and summarize things by learning from a small number of samples like humans. The metric-based few-shot learning method is designed to learn a low-dimensional embedding space and query samples can be classified based on a distance between the query samples and the class embeddings in this space. In this paper, the key issues, class representation learning and similarity learning , are discussed to sort out the relevant literature. Only metric-based few-shot learning methods are classified in a detailed and comprehensive way, and they are classified from the perspective of key issues. Finally, the experimental results of current representative research on commonly used image classification datasets are ",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "tieredImageNet",
+        "ImageNet",
+        "Omniglot",
+        "CUB",
+        "AwA"
+      ],
+      "setting": "",
+      "backbones": [
+        "ResNet-12",
+        "ResNet-18",
+        "Conv4",
+        "WRN"
+      ]
+    }
+  },
+  {
+    "no": 31,
+    "title": "基于深度元学习的小样本图像分类研究综述",
+    "year": 2018,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1812.03664)",
+    "src": "科研/第一周/基于深度元学习的小样本图像分类研究综述_周伯俊.pdf",
+    "abstract": "：Deep meta- learning has emerged as a popular paradigm for addressing few- shot classification problems. A comprehensive review of recent advancements in few-shot image classification algorithms based on deep meta-learning is provided. Starting from the problem description, the categorizes of the algorithms based on deep meta-learning for few- shot image classification are summarized, and commonly used few-shot image classification datasets and evaluation crite- ria are introduced. Subsequently, typical models and the latest research progress are elaborated in three aspects: model- based deep meta-learning methods, optimization-based deep meta-learning methods, and metric-based deep meta-learning methods. Finally, the performance analysis of existing",
+    "limits": "超参数调整难； 可解释性差 计算开销大；容 易过拟合 容易受标签数据 噪声的影响 适用场景 样本类别较 少的场景 训练样本较 多的场景 训练样本较 多的场景 表1 基于深度元学习的小样本图像分类方法对比 Table 1 Comparison of few-shot image classification methods based on deep meta-learning 图2 基于深度元学习的小样本图像分类示意图 Fig.2 Schematic view of few-shot image classification based on deep meta-learning 元学习器 训练 提供大量训练任务 N-way-K-shot 基学习器 初始化参数 新基学习器 初始化参数 参数 更新 验证 提供少量新任 务的训练资料 参数 更新 适应新任 务的模型 Dtest ϕ* ϕ Dval T1,T2,…,Tn Ti =(DS Ti,D Q Ti) Dtrain 周伯俊，等：基于深度元学习的小样本图像分类研究综述 3",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "tieredImageNet",
+        "ImageNet",
+        "Omniglot",
+        "FC100",
+        "CUB"
+      ],
+      "setting": "",
+      "backbones": [
+        "Conv4",
+        "WRN"
+      ]
+    }
+  },
+  {
+    "no": 32,
+    "title": "基于距离度量学习的SAR图像识别方法",
+    "year": null,
+    "family": "",
+    "cat": "paper",
+    "kind": "CNKI 文献（CAJ 原件，未抽文本）",
+    "venue": "CNKI 文献（CAJ 原件，未抽文本）",
+    "src": "科研/第一周/基于距离度量学习的SAR图像识别方法_高飞.caj",
+    "abstract": "",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 33,
+    "title": "慧烧结低碳排放的过程调控数学模型",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/慧烧结低碳排放的过程调控数学模型.docx",
+    "abstract": "烧结烟气中CO排放是钢铁行业面临的主要环保挑战之一。河北省于2025年颁布的CO排放地方标准要求唐山、邯郸两地烧结烟气CO排放量不高于2800 mg/m³，给钢铁企业带来了巨大的减排压力。本文基于某钢厂2442组烧结过程时间序列数据，构建了从风箱负压到温度预测、CO浓度预测及负压调控优化的完整数学模型体系。 针对问题一，建立了基于风箱负压的风箱温度预测模型。通过将南北侧温度取平均处理，采用随机森林回归模型，实现18个风箱的精准温度预测，平均R²达到0.50，平均RMSE为12.74℃。模型揭示了风箱负压与温度间存在非线性相关关系，尤其对高温区域（14#~18#风箱）具有较好的预测能力。 针对问题二，通过互相关分析发现了各风箱与CO排放间存在显著时滞特性（早期风箱可达92~191步），构建了基于特征时滞配准的梯度提升回归树（GBRT）预测模型，全数据集R²达到0.645，RMSE为302.87 mg/m³。分析表明，中部风箱（8#~13#）的负压和温度是影响CO排放的关键因素。 针对问题三，基于GBRT预测模型构建了非线性规划优化模型，以各风箱负压95%置信区间为约束，以CO浓度最小化为目标，采用多起点L-BFGS-B算法求解。优化方案可将CO排放从3533.80 mg/m³降至3223.80 mg/m³，减排幅度达8.77%，同时给出了各风箱负压的定量调控建议。本研究为烧结过程低碳智能化运行提供了系统的理论支撑和可行的技术方案。",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 34,
+    "title": "数学建模论文_修订版",
+    "year": 2025,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/数学建模论文_修订版 (1).docx",
+    "abstract": "烧结工序是钢铁生产流程中CO排放的核心来源，烟气CO原始浓度通常高达8000–10000 mg/m³。在河北省2025年颁布烧结烟气CO排放地方标准（≤2800 mg/m³）的背景下，如何利用烧结过程海量时序数据实现CO排放的精准预测与优化调控，是钢铁行业绿色低碳转型的关键技术难题。 本文围绕”风箱温度预测→CO浓度预测→负压优化调控”三个递进问题，构建了完整的智慧烧结过程调控数学模型体系。问题一：以风箱负压为核心，融合相邻风箱负压与大烟道全局参数，基于随机森林建立18个风箱的温度预测模型，平均R²达0.6036，平均RMSE为9.14℃，验证了负压-温度间稳定的非线性映射关系。问题二：创新性地提出”预测CO偏离值”策略——将目标变量从CO绝对值转换为当前CO相对于历史5步均值的偏离量，从根本上剥离CO序列的强自相关性，迫使模型学习风箱参数对CO异常的因果驱动规律。基于LightGBM + Optuna贝叶斯超参数优化与3折时序交叉验证构建预测模型，结合SHAP可解释性分析定量揭示了中部和后段风箱负压为CO排放的关键影响因素——负压增大（更负）→供氧改善→促进CO氧化为CO₂，SHAP值方向与烧结工艺机理高度吻合。问题三：建立”温度预测→CO预测”双模型串联优化框架，以18个风箱负压为决策变量、CO浓度最小化为目标，采用差分进化全局搜索 + 多起点L-BFGS-B精细搜索的两阶段混合优化策略，在满足边界约束和相邻负压平滑惩罚的条件下，获得CO预期降幅2.92%（3545.07 → 3441.64 mg/m³）的最优负压组合。蒙特卡洛鲁棒性验证确认了优化解的稳定性。优化结果呈现”中部强、两端弱”的负压分布特征——中部风箱（6#–12#）需增大负压以增强供氧和CO氧化，前/后段可适度调低负压以避免热",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 35,
+    "title": "数学建模论文评估报告",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/数学建模论文评估报告.docx",
+    "abstract": "数据矛盾、部分模型精度偏低等关键问题，若不修正将直接影响评奖等级。 综合判断，该论文当前处于省赛二等奖水平，若能补全第五问、修正数据矛盾、提升模型精度，有望冲击省赛一等奖。以下从论文亮点、关键问题、改进建议三个维度展开详细分析。 1.1 综合评分一览 依据全国大学生数学建模竞赛评审标准，从六个维度对该论文进行量化打分，结果如下： 二、论文亮点与优势分析 尽管存在不足，该论文在方法选择、结构组织和理论论证方面仍有若干值得肯定的亮点，这些亮点也是论文能够达到省赛二等奖水平的基础。 2.1 方法体系丰富，前沿方法运用得当 论文构建了物理锚定 + 梯度博弈 + 不确定性量化三位一体框架，将 PINN（物理信息神经网络）、GradNorm（自适应损失均衡）、庞特里亚金极大值原理（PMP）、差分进化（DE）、蒙特卡洛 VaR 等多种方法有机融合。这种多方法协同的思路在数学建模竞赛中属于较高水平，体现了参赛队对前沿机器学习与最优控制理论的跟踪。 具体而言：PINN 用于解决小样本场景下纯数据驱动模型泛化性差的问题；GradNorm 用于解决多任务学习中物理损失与数据损失梯度内耗的问题；PMP 用于对差分进化数值解进行理论最优性校核；蒙特卡洛 VaR 用于量化经济性评估中的不确定性。每个方法的引入都有明确的工程动机，而非简单堆砌，这一点值得肯定。 2.2 理论与数值双重验证，论证闭环 论文在黑启动负荷投切优化部分，先用差分进化（DE）求得数值解，再用庞特里亚金极大值原理（PMP）从理论上证明最多恢复 4/7 负荷的必要性条件，并指出数值解与理论解完全印证。这种数值-理论双重证明的论证方式在竞赛中具有较高的说服力，能够有效提升结果的可信度，是论文的一大亮点。 具体地，论文将负荷投切建模为切换系统，状态变量 x =",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 36,
+    "title": "数学建模论文评估报告",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/新版论文评估报告.docx",
+    "abstract": "PINN RMSE=0.077与正文表5=0.182矛盾；摘要纯数据驱动RMSE=0.203与正文=0.0114矛盾。 新版改进：重写摘要，明确区分了不同场景下的RMSE：光伏PINN在同源数据下RMSE=0.182（R²=0.703），但在小样本冷启动场景（100组训练样本）纯数据驱动RMSE=0.203、PINN RMSE=0.0774。数据矛盾已解决。 防守论证增添：新版增加了“防守论证”段落，主动解释了“样本内精度损失换取样本外泛化能力”的权衡逻辑，这是高水准论文的必要元素。 2.4 改进四：黑启动失败边界扫描（+2分） 原版状态：原版仅给出基准参数下的结论（“无过流风险”），缺乏失败边界探索。 新版改进：新增“参数敏感性与失败边界探索”段落，通过三维扫描（剰磁、阻抗、联合极端）揭示了失败临界条件：剰磁>0.75 p.u.或|Z_sys|<0.035 p.u.时存在失败风险。并给出三种缓解措施（合闸角控制、串联限流电抗器、剰磁消除）。 价值：将黑启动从“无风险”升级为“有边界、可控制”，体现了工程实用价值，是论文亮点之一。 2.5 改进五：配置优化升级为非线性模型（+1分） 原版问题：原版配置优化是简单的线性模型NPV(N)=475.1N，“IRR与台数无关”是线性模型的必然结果，缺乏工程价值。 新版改进：重建非线性NPV模型，考虑了成本规模经济、市场饱和、运维规模经济三个实际因素，用fmincon求解得出N=3台为NPV最优。并给出了多目标Pareto前沿分析，区分一般场景（N=2）与高可靠性场景（N=3）。 2.6 改进六：增加参考文献与代码附录（+1分） 原版状态：原版参考文献较少，代码附录不完整。 新版改进：新版增加了12篇参考文献，覆盖PINN、GradNorm、PMP、MC-",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 37,
+    "title": "智慧烧结低碳排放的过程调控数学模型",
+    "year": 2025,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/智慧烧结低碳排放的过程调控数学模型.docx",
+    "abstract": "烧结烟气中CO排放是钢铁行业面临的主要环保挑战之一。河北省于2025年颁布的CO排放地方标准要求唐山、邯郸两地烧结烟气CO排放量不高于2800 mg/m³，给钢铁企业带来了巨大的减排压力。本文基于某钢厂2442组烧结过程时间序列数据，构建了从风箱负压到温度预测、CO浓度预测及负压调控优化的完整数学模型体系。 针对问题一，建立了基于风箱负压的风箱温度预测模型。通过将南北侧温度取平均处理，采用随机森林回归模型，实现18个风箱的精准温度预测，平均R²达到0.50，平均RMSE为12.74℃。模型揭示了风箱负压与温度间存在非线性相关关系，尤其对高温区域（14#~18#风箱）具有较好的预测能力。 针对问题二，通过互相关分析发现了各风箱与CO排放间存在显著时滞特性（早期风箱可达92~191步），构建了基于特征时滞配准的梯度提升回归树（GBRT）预测模型，全数据集R²达到0.645，RMSE为302.87 mg/m³。分析表明，中部风箱（8#~13#）的负压和温度是影响CO排放的关键因素。 针对问题三，基于GBRT预测模型构建了非线性规划优化模型，以各风箱负压95%置信区间为约束，以CO浓度最小化为目标，采用多起点L-BFGS-B算法求解。优化方案可将CO排放从3533.80 mg/m³降至3223.80 mg/m³，减排幅度达8.77%，同时给出了各风箱负压的定量调控建议。本研究为烧结过程低碳智能化运行提供了系统的理论支撑和可行的技术方案。",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 38,
+    "title": "智慧烧结低碳排放的过程调控数学模型",
+    "year": 2025,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/智慧烧结低碳排放的过程调控数学模型_含代码.docx",
+    "abstract": "烧结烟气中CO排放是钢铁行业面临的主要环保挑战之一。河北省于2025年颁布的CO排放地方标准要求唐山、邯郸两地烧结烟气CO排放量不高于2800 mg/m³，给钢铁企业带来了巨大的减排压力。本文基于某钢厂2442组烧结过程时间序列数据，构建了从风箱负压到温度预测、CO浓度预测及负压调控优化的完整数学模型体系。 针对问题一，建立了基于风箱负压的风箱温度预测模型。通过将南北侧温度取平均处理，采用随机森林回归模型，实现18个风箱的精准温度预测，平均R²达到0.50，平均RMSE为12.74℃。模型揭示了风箱负压与温度间存在非线性相关关系，尤其对高温区域（14#~18#风箱）具有较好的预测能力。 针对问题二，通过互相关分析发现了各风箱与CO排放间存在显著时滞特性（早期风箱可达92~191步），构建了基于特征时滞配准的梯度提升回归树（GBRT）预测模型，全数据集R²达到0.645，RMSE为302.87 mg/m³。分析表明，中部风箱（8#~13#）的负压和温度是影响CO排放的关键因素。 针对问题三，基于GBRT预测模型构建了非线性规划优化模型，以各风箱负压95%置信区间为约束，以CO浓度最小化为目标，采用多起点L-BFGS-B算法求解。优化方案可将CO排放从3533.80 mg/m³降至3223.80 mg/m³，减排幅度达8.77%，同时给出了各风箱负压的定量调控建议。本研究为烧结过程低碳智能化运行提供了系统的理论支撑和可行的技术方案。",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 43,
+    "title": "数学建模论文评估报告",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/第三版论文评估报告.docx",
+    "abstract": "数据表述仍需优化 3.2 创新点表述可进一步突出 论文的四个创新点已经明确列出，但在摘要中的突出程度不足。建议在摘要中增加一句“本文四大创新”的概括性表述，让评委一眼能看到论文的核心贡献。 3.3 热建模的实际验证仍有空间 虽然热建模已经很完整，但烫负荷预测RMSE=0.089 MW、R²=0.81的精度相比电气部分（R²=0.703）已经更高，但仍缺乏与真实园区热负荷数据的对比验证。建议在展望中提及“未来将引入真实园区热负荷数据验证”，以体现诚实和严谨。 四、国一冲刺建议 论文已经达到国一门槛，下面的建议是为了进一步提升评奖等级，从“达标”走向“突出”： 4.1 摘要最终优化 ● 明确标注场景：在“PINN RMSE=0.0774”后补充“（100组训练样本冷启动场景）” ● 突出四大创新：在摘要末尾增加一句概括性表述 4.2 图表与可视化优化 ● 电热耦合架构图：新增一张电热耦合系统架构图，展示电气-热力-数据三任务的耦合关系 ● 黑启动失败边界图：新增一张参数扫描热力图，展示剩磁-阻抗平面上的失败区域 4.3 创新点表述强化 在第八章创新点中，建议将“电热耦合+三任务GradNorm”作为第一创新点重点表述，因为这是本文最具原创性的贡献。同时在摘要中也要突出这一点。 五、竞赛定位预测 5.1 评分预测 5.2 评奖等级预测 六、总结 经过三轮迭代，论文实现了从“省赛二等”到“国家一等奖门槛”的质变。本版的六大改进（电热耦合建模、黑启动失败边界、多变量敏感性、产业化路径、结论与展望、参考文献）直击国一评分标准中的关键短板，使论文在完整性、创新性、严谨性三个维度均达到了国一要求。 论文现在的状态是：完整、创新、严谨、精美四要素基本齐备，具备冲击国家一等奖的实力。建议在最后阶段重点优化摘要和图表",
+    "limits": "",
+    "conclusion": "新增了完整的第八章“结论与展望”，包含三个子节： ● 8.1 主要结论：三大结论分别对应三个问题，逻辑清晰 ● 8.2 创新点：明确列出四个创新点，包括电热耦合PINN、三重验证体系、全链条产业化闭环、诚实揭示边界 ● 8.3 展望：四个方向（真实场景验证、智能优化升级、长期动态规划、多能互补拓展）",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 44,
+    "title": "数学建模论文评估报告",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文档（自撰/翻译稿）",
+    "src": "科研/第一周/第四版论文评估报告.docx",
+    "abstract": "数据表述优化（+0.5分） 摘要中0.0774（冷启动）和0.182（全样本）的区分可以在摘要中用括号注明场景，避免评委误读为数据打架。 4.2 文献对比强化（+0.5分） 增加与2024-2025年PINN在电力系统应用的最新文献对比，特别是电热耦合建模领域的文献，突出本文的差异化贡献。 4.3 图表精美度（+0.5分） 确保所有图表配色统一、分辨率≥300dpi，统一字体与坐标轴标签样式。 4.4 参考文献时效性（+0.5分） 当前12篇参考文献中，2024-2025年的文献占比偏低，建议增加2-3篇近两年的PINN与电力系统交叉领域文献。 五、竞赛定位预测 5.1 优势分析 ● 方法体系完整：PINN + GradNorm + PMP + 蒙特卡洛VaR + 鲁棒性测试，覆盖建模、优化、经济、风险四个维度 ● 创新点明确：电热耦合三任务PINN是可以在摘要中一句话说清楚的核心贡献 ● 验证严谨：理论证明（PMP）+ 数值验证（DE）+ 边界探索（参数扫描）+ 鲁棒性测试（±30%）四重论证 ● 产业化闭环：从技术到商业到政策的端到端方案，贴合工程实际 5.2 风险分析 ● 评委主观因素：国一评审具有一定主观性，同样水平的论文可能因评委偏好不同而结果不同 ● 竞争对手强度：全国赛区强队众多，同题材可能有其他队伍采用类似方法 ● 细节打磨不足：摘要数据表述、图表精美度等细节仍有提升空间 六、总结与祝贺 经过四轮迭代优化，论文已从初版的省赛二等水平跳跃至国赛一等奖水平，并具备冲刺国家一等奖的竞争力。这一版本的论文具备了国一论文的全部典型特征： ● 完整：五问全部完成，电热耦合建模系统化，产业化路径闭环 ● 创新：电热耦合三任务PINN是明确的方法贡献 ● 严谨：理论证明 + 数值验证 + 鲁棒性",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 45,
+    "title": "碳化硅外延层厚度的红外干涉测量",
+    "year": null,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文献",
+    "src": "科研/第一周/融合版-碳化硅与硅外延层厚度红外干涉测定.md",
+    "abstract": "** 红外干涉法是外延层厚度测量中唯一兼具无损伤、非接触、高精度的测量手段。本文以碳化硅 (SiC) 外延层的红外干涉光谱为对象， 建立\" 双光束干涉---多光束干涉\" 统一的薄膜干涉测厚模型， 设计基 于峰位共振序次拟合的稳健算法，并针对硅 (Si) 与碳化硅两种衬底材料完成了厚度反演与可靠性分 析。 > 针对问题一：依据薄膜光学干涉原理， > 由外延层上下两界面的两次反射光束建立光程差为 ∆ = 2n2 d cos θ2 > 的双光束干涉模型，得到反射率 R(σ) = A(σ) + B(σ) cos (4πn2 (σ)dσ cos θ2 > )。推导出 > > 干涉极值满足共振条件 2n2 dσ cos θ2 = m (m ∈ Z)，从而给出厚度公式 > ![](media/media/image1.png){width=\"1.087820428696413in\" > height=\"0.3152734033245844in\"} 并计入折 射率色散 n2 (σ) 与入射角引起的 > cos θ2 = > √![](media/media/image2.png){width=\"0.8319324146981627in\" > height=\"0.20878062117235346in\"} 修正。 > > 针对问题二：设计了\" 数据预处理 (剔除 SiC 的 790--990 cm −1 强反射 > reststrahlen 带、Savitzky-- Golay 平滑)→ 极值 (峰位) 自动识别 → > 共振级次 m 对光学波数 n(σ)σ 线性回归 → 由斜率反演厚 度 d \" > 的完整算法。对同一 SiC 晶圆在 10◦ 、15◦ 两入射角的实测谱 (附件 1、附件 > 2) 计算，分别得",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 46,
+    "title": "烟幕干扰弹的投放策略",
+    "year": 2025,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "CNKI 学位论文",
+    "src": "科研/第一周/论文-1-修订版.docx",
+    "abstract": "烟幕干扰弹通过化学燃烧或爆炸分散形成气溶胶云团，在目标前方特定空域形成遮蔽，从而干扰敌方光电制导武器的瞄准与跟踪，是光电对抗中成本低、效费比高的软杀伤手段。本文针对 2025 年全国大学生数学建模竞赛 A 题给定的多场景烟幕干扰弹投放优化问题，以“有效遮蔽时长最大化”为核心目标，建立了三维运动学模型、几何遮蔽判定模型、时间区间并集度量模型与分层递进优化策略，依次完成了从单机单弹固定参数仿真到五机多弹多目标协同优化共五个子问题的建模与求解。 在运动学层面，依据经典牛顿力学分别建立了导弹的匀速直线运动、无人机的等高度匀速直线运动、干扰弹脱离后的平抛运动以及烟幕云团的匀速下沉运动模型，刻画了烟幕云团以 3 m/s 下沉、半径 10 m、有效时长 20 s 的时空演化过程。在遮蔽判定层面，采用蔡志杰教授提出的圆柱上下底面圆周离散化遮蔽定理，对真目标上下底面圆周各采样 24 个点（共 48 点），将连续体遮蔽判定降维为有限点—线段—球体距离判定，当且仅当 48 点同时被遮蔽时认定真目标被有效遮蔽，并以 N = 12~192 的收敛性测试验证 48 点相对基准误差为 0.00%。在度量层面，采用遮蔽时间区间并集度量，准确反映题目“遮蔽可中断、不重复累计”的要求。 针对五个子问题的不同规模，本文采取差异化求解策略并均进行了多方法横向对比以择优采用。问题一采用自适应步长离散时间扫描法（dt = 0.005 s），得到有效遮蔽时长 1.3920 s，起爆点 (17188, 0, 1736.5)，投放点 (17620, 0, 1800)。问题二采用网格搜索初筛与局部精化相结合的混合策略，并以粒子群算法交叉验证（两者结果一致），得到最优参数 θ = 8.0°、v = 85.3 m/s、t_drop ≈ 0 s、τ_d",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": [
+        "CLIP"
+      ]
+    }
+  },
+  {
+    "no": 47,
+    "title": "烟幕干扰弹的投放策略",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文献",
+    "src": "科研/第一周/论文-1-终版.pdf",
+    "abstract": "烟幕干扰弹通过化学燃烧或爆炸分散形成气溶胶云团，在目标前方特定空域形成遮蔽， 从而干扰敌方光电制导武器的瞄准与跟踪，是光电对抗中成本低、效费比高的软杀伤手段。 本文针对2025 年全国大学生数学建模竞赛A 题给定的多场景烟幕干扰弹投放优化问题， 以“有效遮蔽时长最大化”为核心目标，建立了三维运动学模型、几何遮蔽判定模型、时 间区间并集度量模型与分层递进优化策略，依次完成了从单机单弹固定参数仿真到五机多 弹多目标协同优化共五个子问题的建模与求解。 在运动学层面，依据经典牛顿力学分别建立了导弹的匀速直线运动、无人机的等高度 匀速直线运动、干扰弹脱离后的平抛运动以及烟幕云团的匀速下沉运动模型，刻画了烟幕 云团以3 m/s 下沉、半径10 m、有效时长20 s 的时空演化过程。在遮蔽判定层面，采用蔡 志杰教授提出的圆柱上下底面圆周离散化遮蔽定理，对真目标上下底面圆周各采样24 个点 （共48 点），将连续体遮蔽判定降维为有限点—线段—球体距离判定，当且仅当48 点同 时被遮蔽时认定真目标被有效遮蔽，并以N = 12~192 的收敛性测试验证48 点相对基准误 差为0.00%。在度量层面，采用遮蔽时间区间并集度量，准确反映题目“遮蔽可中断、不 重复累计”的要求。 针对五个子问题的不同规模，本文采取差异化求解策略并均进行了多方法横向对比以 择优采用。问题一采用自适应步长离散时间扫描法（dt = 0.005 s），得到有效遮蔽时长 1.3920 s，起爆点(17188, 0, 1736.5)，投放点(17620, 0, 1800)。问题二采用分层网格扫描与 局部精化相结合的策略，得到最优参数θ = 5.0°、v = 135 m/s、t_drop = 0.9 s、τ_det = 0.05 s，有效遮蔽时长4.5",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": [
+        "CLIP"
+      ]
+    }
+  },
+  {
+    "no": 48,
+    "title": "《烟幕干扰弹投放策略》论文诊断报告 —— 国特冲刺版",
+    "year": null,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文献",
+    "src": "科研/第一周/评审报告_烟幕干扰弹论文_国特冲刺.md",
+    "abstract": "、表 8、6.6/7.6 节、图 6 全要更新)。 > ⚠️ 以上 FY4 参数基于我的独立引擎, 请先在你的 `core.py` 引擎里复现验证, 再据此修订论文。 ### 2.3 问题五: 论文 / 代码 / 表8 三处弹数互相矛盾 - **代码 `problem5.py` ALLOCATION**: M1=FY1×3+FY5×1, M2=FY2×3+FY3×1, M3=FY3×2 → 共 **10 弹有效**; - **论文 6.6 节**: “M3 由 FY3 两枚干扰”(与代码一致); - **论文 7.6 节 + 表 8**: “全部投放弹均有效(**9 枚**)”、“M3 有效窗口仅容一枚弹(2.225 s)”。 三处对不上。若代码为真 → 应写 10 弹; 若论文为真 → 代码要删掉 FY3 对 M3 的第二枚。评委无法复现, 复现性零分。M3 的 2.225 s 究竟是“单弹时长”还是“两弹并集”也需在表 8 注明(若两弹区间重叠则并集合理)。 --- ## 三、次重要问题(P1) ### 3.1 问题二 “全局最优 4.5610 s” 声称不成立 - 我用**比论文更粗的网格**(θ步2°/v步5/td步0.5/τ步0.25)独立搜索, 就找到 **4.5800 s**(θ=6°, v=75, td=0.5, τ=0.55), 高于论文声称的 4.5610。 - 论文 6.2 节描述网格步长 “θ=5°/v=5/0.5 s/0.2 s”, 但代码 `problem2.py` 实际是 **θ=15°/v=10/td=5/τ=0.5**。若真用论文描述的网格, 理应找到 ≥4.58 的点。→ 要么描述与代码不符, 要么 “全局最优” 措辞夸大。 - 正确表述应是 “双层确定性搜索",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 49,
+    "title": "（中译）译文_Dual Adaptive Representation Alignment for Cross-Domain Few-Shot Learning",
+    "year": 2014,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1409.1556)",
+    "src": "科研/第一周/译文_Dual Adaptive Representation Alignment for Cross-Domain Few-Shot Learning.pdf",
+    "abstract": "——少样本学习旨在通过学习基础知识来识别支持样本 有限的新查询。近期在此背景下的研究进展假设基础知识和新 查询样本分布在相同的领域，但这对于实际应用通常并不可行。 针对这一问题，我们提出解决目标领域中仅有极少样本的跨域 少样本学习问题。在此现实背景下，我们通过提出一种有效的 双自适应表示对齐方法，重点关注元学习器的快速适应能力。 在我们的方法中，首先提出了一种原型特征对齐，将支持实例 重新校准为原型，并使用可微闭式解对这些原型进行重新投影。 因此，通过跨实例和跨原型关系，可以将学习知识的特征空间 自适应地转换为查询空间。除了特征对齐外，我们还进一步提 出了一个归一化分布对齐模块，该模块利用查询样本的先验统 计信息来解决支持样本和查询样本之间的协变量偏移。通过这 两个模块，构建了一个渐进式元学习框架，以在极少样本的情 况下进行快速适应，同时保持其泛化能力。实验证据表明，我 们的方法在4个CDFSL基准测试和4个细粒度跨域基准测试上取 得了新的最优结果。 索引术语—自适应表示对齐、跨域、少样本学习。 一、",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "CUB",
+        "Stanford",
+        "EuroSAT",
+        "Cars"
+      ],
+      "setting": "5-way 5-shot",
+      "backbones": [
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 51,
+    "title": "零碳园区论文_排版优化版",
+    "year": 2026,
+    "family": "",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "本地文献",
+    "src": "科研/第一周/零碳园区论文_排版优化版 (4).pdf",
+    "abstract": "冲突与悖论：广泛认知中“纯机理模型精度最高”——本文30 节点潮流实验中同源数据下机理 模型RMSE≈0。然而，参数敏感性分析发现：线路参数仅±5% 的漂移即可使机理模型误差恶 化约8 倍（0.005 →0.0395），而零碳园区恰是参数高度不确定、数据天然稀缺的“糟糕数据”场 景。为驯服这种不确定性，本文构建“物理锚定+ 梯度博弈+ 不确定性量化”三位一体的物理信 息融合建模框架，并以黑启动动态分析与储能经济优化验证其工程价值。 (1) 物理信息建模。融合单二极管光伏等效电路、储能SOC 演化、负荷物理规律与配网潮流 方程，构建四类PINN 模型。提出基于GradNorm 的自适应损失均衡机制（式(5) 式(7)），证明其 权重更新是凸优化问题的梯度下降，从数学上消除固定权重导致的“物理—数据梯度内耗”（简 单NTK 梯度比发散至λ = 2.6、R2 < 0，GradNorm 稳定收敛至wphys = 0.79）。储能SOC 预测 RMSE= 0.0195、功率RMSE= 0.0218，MC-Dropout 95% 覆盖率100%；消融实验表明数据稀缺 时纯数据驱动崩坏（RMSE= 0.203）而PINN 保持稳定（RMSE= 0.077）——物理约束是冷启动 场景的“保底机制”。 (2) 黑启动分析。基于分段线性磁化曲线与RK4 积分建立励磁涌流模型，涌流峰值仅0.30 ∼ 0.31 p.u.（远低于过流阈值1.0 p.u.），最大电压暂降0.0194 p.u.。将负荷投切重构为最小时间最优控 制问题，经庞特里亚金极大值原理（式(9)、式(10)）推导出功率非降序必要条件与可行性上界，理 论上严格证明“PCS 容量1.0 MW 下最多恢复4/7 负荷”，与DE 数值解（最优顺序[1, 2, ",
+    "limits": "",
+    "conclusion": "print(\"\\n\" + \"=\" * 60) print(\"【第三问完成】\") print(\"=\" * 60) print(\"\\n【运营策略建议】\") print(\" 1. 日常模式: 参与峰谷套利(低谷充电, 高峰放电)\") print(\" 2. 增值服务: 为园区电动重卡提供快充服务\") print(\" 3. 应急模式: 极端天气/故障时保障一级负荷供电\") print(\" 4. 碳交易: 核算碳减排量, 参与碳市场交易\") return { 'baseline': baseline, 'sensitivity': sensitivity, 'configs': configs }",
+    "settings": {
+      "datasets": [
+        "VOC"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "CLIP"
+      ]
+    }
+  },
+  {
+    "no": 52,
+    "title": "基于匹配网络模型的小样本机器学习方法研究",
+    "year": 2020,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "CNKI 学位论文",
+    "src": "科研/第2周/基于匹配网络模型的小样本机器学习方法研究_张潆心.pdf",
+    "abstract": "In recent years, as the computer technology developing at a high rate of speed and a large number of data generated by the Internet, deep learning has made remark- able achievements in computer vision, auto machine translation, speech recognition, automaic drive and other fields. However, the current popular recognition algorithms, such as AlexNet [1]、VGGNet [2]、ResNet [3], etc., need to be trained on the data sets of at least thousands of training samples in each category to get better results in the corresponding categories. And it is difficult to continue to learn new categories through a small number of samples. These conditions limit the application of deep learning in some areas of data scarcity. Therefore, there are many research fields such a",
+    "limits": "了dropout0.5 的Match、加了dropout0.5 的Maynet各自结果以及各验证集对比结果 （earlystop 设置相同）. 25",
+    "conclusion": "S4.1 总结 本文主要基于训练集与测试集同类的数据集Omniglot及Flower 对MatchingNet模 型进行改进及可视化. (1)针对Omniglot数据集. 在网络中添加dropout正则化防止过拟合，提出新的学习率衰减策略加快网络训练 速度. 通过分析判错样本提出创新的特征融合方法Mynet，同时将识别网络Resnet、Den– sNet 特征提取策略融合进MatchingNet. 5way 1shot 任务上对比各模型Mynet 准确率 最高，比Match 提高0.6%. 对比反卷积可视化方法采用效果更好的梯度反卷积方法对模型进行可视化，观察 到模型具有学习提取特征的能力，同时解释了Mynet不同于Match 的工作机制. (2)针对Flower数据集. 对各种改进模型进行对比，发现Mynet准确率依然最高，5way 1shot任务比Match提 高6.5%，5way 5shot任务提高3.8%. 通过分析dropout 在网络中不同位置，发现在输入 后加dropout可起到对数据添加噪声的作用，数据量较少时可起到很好的防止过拟合 作用，但会降低准确率指标. 同时dropout 指标的选择也很重要，建模时应综合考虑各 种因素. 结合Omniglot可视化结果得出结论：固定通道学习特定特征，且不同通道会学习 类似特征，颜色信息有助于模型学习，模型会同时学习目标及背景等信息. 可视化模型 有助于理解模型，为",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "Omniglot"
+      ],
+      "setting": "5-way 1-shot",
+      "backbones": [
+        "ViT"
+      ]
+    }
+  },
+  {
+    "no": 53,
+    "title": "基于度量学习的小样本学习研究",
+    "year": 2016,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1605.06065)",
+    "src": "科研/第2周/基于度量学习的小样本学习研究_聂金龙.pdf",
+    "abstract": "Few shot learning is a task of learning from a few examples, which poses a great challenge for current machine learning algorithms. One of the most effective approaches for few shot learning is metric learning. In particular, the goal of metric-based approaches is to learn a mapping function. The quality of learned mapping determines the effectiveness of metric learning algorithms. However, due to the scarcity of samples, it is extremely difficult to learn a high-quality mapping function. Based on that, this paper proposes few shot learning with margin, which improves the quality of the learned embedded representation. To introduce the margin, this paper proposes multi-way contrastive loss based on the characteristics of few shot scenes. So the few s",
+    "limits": "",
+    "conclusion": "当今社会，人工智能正在逐步的走进大家的生活中。比如智能语音助手、信息理解 与推荐等，这些问题中广泛地使用了人工智能技术。然而现有的算法很多是基于大数据 完成的，在样本不足的情况下算法性能大打折扣。正是由于这些原因，小样本问题作为 人工智能中的难点，逐渐受到诸多研究者的关注。 本文首先对小样本学习方法做了概述，并介绍了度量学习。基于度量的小样本学习 旨在通过学习样本间的关系实现背景知识的迁移，以减少目标类别上所需的样本数量。 本文对该类方法所存在的问题进行分析，然后从分别从嵌入表示和类别推断两个角度对 基于度量的小样本学习进行了改进。本文提出了两个工作，分别是带间隔的小样本学习 和基于图正则的小样本学习。带间隔的小样本学习从嵌入表示出发，对现有的算法在学 习嵌入表示中所存在的问题进行了分析。带间隔的小样本学习利用一个新的损失函数， 提升了所学习的嵌入表示的质量。带间隔的小样本学习可以结合到各种基于度量的小样 本学习中，本文给出了带间隔的原型网络和带间隔的匹配网络的实现方法。本文的实验 表明带间隔的小样本学习模型可以取得更好的表现，模型的泛化能力得到提升。并且， 本文的嵌入表示可视化实验证实了带间隔的小样本学习确实可以得到更优的嵌入表示。 另外，本文还提出了基于图正则的小样本学习，该工作优化了类别推断的过程。数 据的分布直接影响了分类策略的有效性，并且不同的数据往往有着不同的分布。为此， 该工作引入图正则化来减小数据分布对分",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "Omniglot"
+      ],
+      "setting": "9-way 1-shot",
+      "backbones": [
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 54,
+    "title": "基于深度网络的快速少样本学习算法",
+    "year": 2021,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "中文期刊/会议",
+    "src": "科研/第2周/基于深度网络的快速少样本学习算法_代磊超.pdf",
+    "abstract": "The cognitive process of the few-shot learning method simulating human learning from a small number of samples is one of the hotspots in the machine learning field．To solve the problems of large task volume and serious overfitting in the iterative process of the current few-shot learning methods， a fast few-shot learning algorithm based on deep network is proposed．Firstly，the kernel density estimation and image filtering methods are utilized to add multiple types of random noise to the training set to generate support sets and query sets．Then，the prototype network is applied to extract the image features of the support set and query set．According to the Bregman divergence，the center point of the support sample of each type of support set is employed ",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "Omniglot"
+      ],
+      "setting": "5-way 1-shot",
+      "backbones": []
+    }
+  },
+  {
+    "no": 55,
+    "title": "基于贝叶斯脉冲神经网络的小样本图像分类算法研究",
+    "year": 2018,
+    "family": "Model-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1803.02999)",
+    "src": "科研/第2周/基于贝叶斯脉冲神经网络的小样本图像分类算法研究_赵小曼.pdf",
+    "abstract": "III Abstract In recent years, deep learning technology has achieved remarkable results in the field of image classification by relying on large data samples. However, in many practical application scenarios, there still exist problems such as limited data resources and high labeling costs. Consequently, few-shot learning has emerged as a solution, exhibiting strong potential and advantages in the field of image classification. Nevertheless, traditional few-shot methods are unable to effectively utilize temporal information to extract data features when dealing with spatio-temporal data. The Spiking Neural Network (SNN), as a network model simulating the working mode of the biological nervous system, possesses more similar feature representation and p",
+    "limits": "Hariharan 等人[37]提出了一种基于数据增强的SGM（Similarity Guided Margin） 网络算法，该算法首先利用生成器实现了样本的有效扩充，随后在损失函数中添加 了SGM 正则项，从而显著提升了表征学习的能力。通过数据增强和损失函数设计 两方面的创新，成功提升了模型在小样本学习中的表征学习能力。 数据增强在小样本图像分类方法中是一种常见且基础的技术手段，它能在一 定程度上缓解小样本学习中模型因数据量匮乏导致的过拟合问题。其优点在于操 作简便，效果直观可见。然而，其缺点也同样明显：数据增强通常仅适用于特定数 据集，泛化能力有限，难以直接扩展至其他类型的数据集。此外，数据增强过程中 存在诸多难以控制的客观因素，如若生成的样本分布与真实分布存在显著差异，将 对最终训练出的模型分类准确率产生显著影响。",
+    "conclusion": "49 结 论 深度神经网络在图像分类中的应用常受限于数据稀缺与标注成本高昂，受人 类利用先验知识与经验快速适应新任务的启发，小样本学习逐渐崭露头角，为解决 这一难题提供了新路径。SNN 是一种模拟生物神经系统运作机制的网络结构，它 展现出与生物神经网络更为接近的特征表示和处理能力，其独特的时间编码策略 使得SNN 在处理时空数据方面具有显著优势。传统的小样本图像分类模型缺乏一 定的生物可解释性。因此，本文分别将基于度量学习和基于元学习的小样本图像分 类模型与SNN 结合，提出了三项主要的研究工作，其概述如下： （1）考虑到突触可塑性机制的生物可解释性，基于贝叶斯神经元构造了BSNN 及其学习算法。通过STDP 这种基于突触前后脉冲发放时间相关的学习规则和大 脑皮层中常见的网络基序WTA 在BSNN 网络中实现贝叶斯推理。同时，结合BP 和STDP 学习规则，给出了BSNN 的监督学习算法BP_STDP，该算法使得传统的 BP 算法在SNN 中具有通用性。 （2）基于原型网络（PN）和脉冲序列相似性度量，提出了基于BSNN 特征提 取的PN 度量学习小样本分类算法，称为PN-BSNN。在PN-BSNN 特征提取阶段， 用构建的BSNN 进行特征提取，有效利用样本数据的时间信息以及贝叶斯推理增 强了模型对样本特征的提取能力。在PN-BSNN 距离度量分类阶段，使用基于相关 性的度量方法对脉冲序列之间的距离进行计算并分类。最后",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "Omniglot"
+      ],
+      "setting": "5-way 1-shot",
+      "backbones": [
+        "Conv4"
+      ]
+    }
+  },
+  {
+    "no": 56,
+    "title": "基于马氏距离的度量学习算法研究及应用",
+    "year": 2016,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "CNKI 学位论文",
+    "src": "科研/第2周/基于马氏距离的度量学习算法研究及应用_梅江元.pdf",
+    "abstract": "Abstract With the development of the national economy, our country is gradually carrying out industrial intelligent upgrade. Machine learning is one of the basic theories in intelligent industry. At present, most machine learning algorithms require measuring the similari- ty of samples which are described by feature vectors. Thus, metric learning, which do special study of similarity measurement function, has become one of the most important research topic in machine learning area. There are many kinds of distance measure func- tions. The Mahalanobis distance has become one of the most popular metric function- s because of its excellent properties, including decoupling and dimension independent. Therefore, the research of Mahalanobis distance based m",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "Stanford"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 57,
+    "title": "基于高斯混合模型的变分自动编码器",
+    "year": 2016,
+    "family": "Generation-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1609.04802)",
+    "src": "科研/第2周/基于高斯混合模型的变分自动编码器_李鹏.pdf",
+    "abstract": "- III - Abstract Unsupervised learning, as a way to learn the real world from unlabeled data, can liberate humans from tagging of data. Feynman said: What I cannot create, I do not understand. There are many ways to evaluate the quality of unsupervised learning, among which the generation task is the most direct one. Only when we can generate/create our real world, can we understand it completely. Therefore, generation model has become one of the most popular algorithms in unsupervised learning algorithm in recent years. this paper will introduce one of the most popular generation models in unsupervised learning of complicated distributions，namely variational auto-encoder, a model that can automatically generate data. It is to transform the complex d",
+    "limits": "不同于基于相似性的方法，基于特征的方法以一个N×D 的矩阵为输入，D 是特征的维度，N 仍然是数据样本的个数。此类方法中一个比较经典的算法是 K-means 算法。K-means 算法以平方误差和为目标函数，将所有样本划分为K 个簇。另一个具有代表性的聚类算法是高斯混合模型(Gaussian Mixture Model， GMM)。GMM 假设数据点从高斯混合分布中生成，并且通过期望最大化算法 (Expectation Maximization algorithm，EM)[12]优化模型参数。GMM 能够通过数 据密度函数生成数据样本，这是它相对于K-means 算法的优势。",
+    "conclusion": "-57- 结 论 现实世界中有许多无标签的数据集，而有监督学习算法需要大量的标签化 数据，为了把人类从数据的标签化任务中解放出来，无监督学习成为了非常有 前景的机器学习算法之一。无监督学习算法包括聚类算法和生成模型，生成模 型作为一类能够学习复杂数据分布的概率推理模型，它具有以下三个特点，首 先它能够捕获数据中的复杂分布；其次，它能够进行快速采样，从而生成对应 的数据；最后，它能够对高维数据进行缩放，并且是易于计算的。当然，这三 个特点并不一定能全部满足。 生成式对抗网络和变分自动编码器是现在比较流行的两种生成模型。生成 式对抗网络采用博弈论的思想同时训练两个模型：生成模型G 和判别模型D， 生成模型G 捕获数据的分布，判别模型D 计算样本来自于训练数据集而不是生 成模型的概率。生成式对抗网络有许多优点，比如它能够并行训练样本，所以 它的时间复杂度并没有与数据样本的维度成正比，其次它对生成函数的设计没 有任何限制要求。但是，它也有一些缺点，在训练过程中，它必须找到对抗训 练的纳什平衡点，并且它还有一个不太受控制的隐变量z，所以研究者们从训 练技巧上对它进行了约束，另外，最重要的一点是它生成的图像有时太过于单 一。 而变分自编码器能够保证生成的样本多样化，变分自编码器的目标是最大 化数据集的log 似然，它采用变分推理的方法来最大化边缘似然的变分下界， 从而间接地最大数据集的边缘似然。变分自编码器的变分下界包括两部分：重 ",
+    "settings": {
+      "datasets": [
+        "Omniglot",
+        "CUB"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT"
+      ]
+    }
+  },
+  {
+    "no": 58,
+    "title": "有监督的距离度量学习算法研究进展",
+    "year": 2014,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "中文期刊/会议",
+    "src": "科研/第2周/有监督的距离度量学习算法研究进展_沈媛媛.pdf",
+    "abstract": "Recently, distance metric learning has become one of the most attractive research areas in computer vision and pattern recognition. How to learn an eﬀective distance metric to measure the similarity between subjects is a key problem. A large number of algorithms have been proposed to deal with supervised distance metric learning. This paper reviews and discusses recently developed algorithms for supervised distance metric learning. Based on the partition of pairwise constraints and non-pairwise constraints, some representative algorithms are introduced and their respective pros and cons are analyzed. The prospects for future development and suggestions for further research work are presented in the end.",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "AwA",
+        "LFW"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 59,
+    "title": "采用概率密度比值估计的距离度量学习",
+    "year": 2012,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "中文期刊/会议",
+    "src": "科研/第2周/采用概率密度比值估计的距离度量学习_吕清秀.pdf",
+    "abstract": ": Previous distance metric learning algorithms assume that the training data and test data have the same distri- bution，but the assumption may be not always true in practice．When the training data and test data have different distribu- tion，the distance metric learned from the training data may be not fit for test data．In order to resolve above-mentioned problem，this paper propose a novel distance metric learning with probability density ratio estimation based on NCA( Neigh- bourhood Components Analysis) ，which weight the objective function by applying the probability density ratio．The KNN classification on UCI data sets and Corel images demonstrate that the new method resolve the inconsistent of traditional dis- tance metric learning．",
+    "limits": "于环境变化而相应的测试数据的分布也发生了变 化，在这些情况下，运用训练数据得到的度量矩阵 不一定适用于测试数据。如图1 所示，对于训练数 据来说，第一维x 轴具有更多的区分信息，然而对于 测试数据来说，第二维y 轴却包含更多的区分信息。 因此，使得训练数据中的相似约束对靠近的度量函 数在数据分布改变后不一定能继续使得这些相似 约束对仍然靠近。这就是距离度量学习的不一致 问题。 图1 对于该二类数据的分类来说，在训练数据中， x 轴具有更多的区分信息; 而在测试数据中 y 轴具有更多的区分信息。从训练数据中学习得到的 度量函数在用于测试数据的时候有偏差 Fig．1 For the two classes data classification．On the training dataset，the x-axis is crucial to distinguish the two classes． However，on the test set the y-axis is more important instead．The metric learned from the training set will have bias when generalized to test set 数据挖掘和机器学习等领域的研究中经常遇 到训练数据和测试数据分布不同的问题。例如在 迁移学习 ［14］( transfer learning ) 、多任务学习 ［15］ ( multi －task learning) 、离群点检测( outlier detec- tion) ［16］、条件密度估计以及概率分类等 ［17］实际问 题中，通常都需要估计两个分布不同的样本空间的 概率密度的比值 ［18］。但是鲜有对距离度量学",
+    "conclusion": "本文提出的采用概率密度比值估计的距离度 量学习方法较好的解决了训练数据和测试数据分 布不同情况下距离度量学习的不一致性问题，提高 了度量学习的泛化能力，在UCI 数据集和Corel 图 像库上进行的分类实验验证了本文方法的有效性。 由于概率密度比值估计和度量学习都是一个最优 化问题，算法复杂度比较高，因此如何减少算法复 杂度有待于进一步的研究。 参考文献 ［1］高恒振，万建伟．基于聚类核函数的最小二乘支持向 量机高光谱图像半监督分类［J］．信号处理，2011，27 ( 2) : 276-280． GAO Heng-zhen，WAN Jian-wei．Semi-supervised classi- fication of hyperspectral image based on clustering kernel and LS-SVM［J］．Signal Processing，2011，27( 2) : 276- 280．( in Chinese) ［2］叶敏超，钱沄涛．基于聚类的图像稀疏去噪［J］．信 号处理，2011，27( 10) : 1593-1598． YE Min-chao，QIAN Yun-tao．Clustering based sparse model for image denoising［J］．Signal Processing，2011， 27( 10) : 1593-1598．( in Chine",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 60,
+    "title": "面向多类别分类问题的子抽样主动学习方法",
+    "year": 2022,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "中文期刊/会议",
+    "src": "科研/第2周/面向多类别分类问题的子抽样主动学习方法_施伟.pdf",
+    "abstract": "由于传统主动学习方法的计算量随着问题规模的增大呈指数增长，因此很难应用于大规模多类数据 分类任务中。为解决该问题，设计了一种基于子抽样的主动学习（ｓｕｂｓａｍｐｌｉｎｇ－ｂａｓｅｄ ａｃｔｉｖｅ ｌｅａｒｎｉｎｇ，ＳＢＡＬ）算 法。该算法将无监督聚类算法与传统主动学习方法整合，在二者之间增加了子抽样操作，该操作能够显著降低算 法的时间复杂度，在保证实验准确率的基础上减少实验耗时，从而更加高效地处理大规模数据集的分类问题。实 验结果显示，采用ＳＢＡＬ算法的实验性能优于传统主动学习算法，证明了所提算法可以突破传统主动学习方法不 能处理大规模数据集多类别分类问题的局限性。",
+    "limits": "动学习方法。该方法提出一个标准框架，将无监督聚类算 法、子抽样和主动学习方法进行整合，通过对聚类结果子抽 样，缩小单次计算的数据集规模，进而简化主动学习方法的 处理难度。所提方法在Ｂｉｎａｒｙ Ａｌｐｈａｄｉｇｉｔｓ和ＯＭＮＩＧＬＯＴ 数据集上进行了实验检验，结果证明，本文提出的ＳＢＡＬ标 准框架可以有效处理大规模数据集多类别分类问题，算法 性能对比实验结果显示，ＳＢＡＬ算法的实验性能高于传统 主动学习算法，但框架性能对ｐ值敏感，现有实验结果表 明，当ｐ值较小时，算法平均准确率更高。 本文方法具有通用性，可以更换聚类算法和主动学习 算法，对不同数据集也有较好的泛化性能，适用于多种实际 应用背景，应用前景广泛，能够有效化解训练数据标注缺失 的问题。但仍有亟待解决的问题和需要研究的方向： （１）本文框架只是对传统主动学习算法的部分改进， 没有从本质上突破其精度上限。所以，如何构建全新的算 法模型，解决数据标注难题，仍将是未来需要研究的方向。 （２）本文实验虽然得出了框架性能受ｐ值影响的定性 结论，但还未给出其定量关系，研究ｐ值对实验性能影响的 定量关系，将会有效推动本文框架的实用性。 （３）本文框架是解决大规模数据集多类别分类问题的 一次有效尝试，虽然相较于传统主动学习算法，性能有了较 大提升，但从其平均准确率看，还达不到工程应用的标准， 完善算法流程，进一步提高实验准确率，也将是下一步的研 究方向。 参考文献： ［１］冯蕴天，张宏军，郝文宁．面向军事文本的命名实体识别［Ｊ］． 计算机科学，２０１５，４２（７）：１５－１８，４７． ＦＥＮＧ Ｙ Ｔ，ＺＨＡＮＧ Ｈ Ｊ，ＨＡＯ Ｗ Ｎ．Ｎａｍｅｄ ｅｎｔｉｔｙ ｒｅｃｏｇｎｉ－ ｔｉｏｎ ｆｏｒ ｍｉｌｉｔａｒｙ ｔｅｘｔ［Ｊ］．Ｃｏｍｐｕｔｅｒ Ｓ",
+    "conclusion": "定量关系，将会有效推动本文框架的实用性。 （３）本文框架是解决大规模数据集多类别分类问题的 一次有效尝试，虽然相较于传统主动学习算法，性能有了较 大提升，但从其平均准确率看，还达不到工程应用的标准， 完善算法流程，进一步提高实验准确率，也将是下一步的研 究方向。 参考文献： ［１］冯蕴天，张宏军，郝文宁．面向军事文本的命名实体识别［Ｊ］． 计算机科学，２０１５，４２（７）：１５－１８，４７． ＦＥＮＧ Ｙ Ｔ，ＺＨＡＮＧ Ｈ Ｊ，ＨＡＯ Ｗ Ｎ．Ｎａｍｅｄ ｅｎｔｉｔｙ ｒｅｃｏｇｎｉ－ ｔｉｏｎ ｆｏｒ ｍｉｌｉｔａｒｙ ｔｅｘｔ［Ｊ］．Ｃｏｍｐｕｔｅｒ Ｓｃｉｅｎｃｅ，２０１５，４２（７）：１５－ １８，４７． ［２］ＣＨＥＮＧ Ｇ，ＹＡＮＧ Ｃ Ｙ，ＹＡＯ Ｘ Ｗ，ｅｔ ａｌ．Ｗｈｅｎ ｄｅｅｐ ｌｅａｒｎｉｎｇ ｍｅｅｔｓ ｍｅｔｒｉｃ ｌｅａｒｎｉｎｇ：ｒｅｍｏｔｅ ｓｅｎｓｉｎｇ ｉｍａｇｅ ｓｃｅｎｅ ｃｌａｓｓｉｆｉｃａｔｉｏｎ ｖｉａ ｌｅａｒｎｉｎｇ ｄｉｓｃｒｉｍｉｎａｔｉｖｅ ＣＮＮｓ［Ｊ］．ＩＥＥＥ Ｔｒａｎｓ．ｏｎ Ｇｅｏｅｎｃｅ ａｎｄ Ｒｅｍｏｔｅ Ｓｅｎｓｉｎｇ，２０１８，５６（５）：２８１１－２８２１． ［３］王国胤，何晓．一种不确定性条件下的自主式知识学习模型［Ｊ］． 软件学报，２００３，１４（６）：６８－７４． ＷＡＮＧ Ｇ Ｙ，ＨＥ Ｘ．Ａ ｓｅｌｆ－ｌｅａｒｎｉｎｇ ｍｏｄｅｌ",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 61,
+    "title": "面向异构人脸识别的跨模态度量学习研究",
+    "year": 2022,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "中文期刊/会议",
+    "src": "科研/第2周/面向异构人脸识别的跨模态度量学习研究_霍静.pdf",
+    "abstract": "首页用纸   毕业论文题目 ：面向异构人脸识别的跨模态度量学习研究   计算机科学与技术专业 ２０１３ 级博去生姓名 ： 霍静   指导教 ！＾币 （姓名 、 职称 ） ： 商阳 教授   摘 要   异构人脸识别是指待比对识别的人脸图像来自两个不同模态的人脸识别 ， 如近   红外图像与可见光图像人脸识别 ， 素描与真人照片的人脸识别 ， 低分辨率与高   分辨率图像人脸识别等 ， 本文重点研究了异构人脸识别中的跨模悉度量学习问   题 ， 针对带有模态干扰的异构人脸特征表示 ， 学习距离度量 ， 消除模态的干扰 ，   使得跨模态人脸的同类与不同类距离可分。 具体的 ， 针对异构人脸识别应用中   跨模态度量学习的不同问题 ， 本文主要提出了Ｗ下的四个创新方法 ：   （ １ ） 提出了 一种基于间隔的跨模态度量学习方法 （Ｍａ巧 ｉｎＢａｓｅｄＣｒｏｓｓ －   ＭｏｄａｌＭｅｔｒ ｉｃＬｅａｒｎｉｎｇ ，简称为 ＭＣＭ ２Ｌ ）。针对异构人脸识别中 ， 受模态干扰的   影响 ， 跨模态同类距离与跨模志不同类距离不可分的问题 ， 提出了 一种最大化   跨模态Ｈ元组距离约束中同类与不同类距离之间的间隔的方法。 具体的 ， 采用   的度量函数为基于公共子空间的跨模态度量函数 ， 可Ｗ对两个模态下的特征找   到 一个公共子空间 ， 在公共子空间中对特征进行距离度量 ， 学习该度量函数的   目标包括两部分 ， 第 一部分是最小化跨模态同类样本对的距离 ， 第二部分是约   束跨模态Ｈ元组中的同类样本对的距离小于不同类样本对的距离 一个间隔 ， 该   方法可Ｗ更关注于优化那些同类与不同类样本",
+    "limits": "  提算法与其它 一些度量函数结合 ， 观察效果。 此外 ， 可进 一步提升优化算法的   性能 ， 如将优化算法替换为坐标梯度下降算法来求解带ＬｏｇＤｅｔ正则化的优化问   题。   本章的主要工作已投稿论文 ：   ＪｉｎｇＨｕｏ ，ＹａｎｇＧａｏ ，ＹｉｎｇｈｕａｎＳｈｉ ，Ｈｕ ｊｕｎＹｉｎ ，Ｃｒｏｓｓ －ＭｏｄａｌＭｅｔｒｉｃＬｅａｒｎｉｎｇ   ｆｏｒＡＵＣＯｐ ｔｉｍｉｚａｔｉｏｎ ， （已投稿ＩＥＥＥＴｒａｎｓａｃｔｉｏｎｓｏｎＮｅｕｒａｌＮｅｔｗｏｒｋｓａｎｄＬｅａｒｎｉｎｇ   Ｓｙｓ化ｍｓ）   ６２  ",
+    "conclusion": "１０３   ６ ． １总结 １０３   ６ ．２展望 １０４   参考文献 １０５   简巧剖斗研成果 １１５   致谢 １１９   ｘｉｉ  ",
+    "settings": {
+      "datasets": [],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 62,
+    "title": "Dual Adaptive Representation Alignment for Cross-Domain Few-Shot Learning",
+    "year": 2014,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1409.1556)",
+    "src": "科研/第三周/Dual_Adaptive_Representation_Alignment_for_Cross-Domain_Few-Shot_Learning.docx",
+    "abstract": "—Few-shot learning aims to recognize novel queries with limited support samples by learning from base knowledge. Recent progress in this setting assumes that the base knowledge and novel query samples are distributed in the same domains, which are usually infeasible for realistic applications. Toward this issue, we propose to address the cross-domain few-shot learning problem where only extremely few samples are available in target domains. Under this realistic setting, we focus on the fast adap- tation capability of meta-learners by proposing an effective dual adaptive representation alignment approach. In our approach, a prototypical feature alignment is ﬁrst proposed to recalibrate supportinstances as prototypesandreprojectthese prototypes with a ",
+    "limits": "",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "CUB",
+        "AwA",
+        "Stanford",
+        "EuroSAT"
+      ],
+      "setting": "5-way 5-shot",
+      "backbones": [
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 63,
+    "title": "Prompt, Generate, Then Cache: Cascade of Foundation Models Makes Strong Few-Shot Learners",
+    "year": 2023,
+    "family": "Model-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2303.08129)",
+    "src": "科研/第三周/Prompt_Generate_Then_Cache_Cascade_of_Foundation_Models_Makes_Strong_Few-Shot_Learners.pdf",
+    "abstract": "Visual recognition in low-data regimes requires deep neural networks to learn generalized representations from limited training samples. Recently, CLIP-based methods have shown promising few-shot performance beneﬁted from the contrastive language-image pre-training. We then question, if the more diverse pre-training knowledge can be cascaded to further assist few-shot representation learning. In this paper, we propose CaFo, a Cascade of Foundation models that incorporates diverse prior knowledge of various pre- training paradigms for better few-shot learning. Our CaFo incorporates CLIP’s language-contrastive knowledge, DINO’s vision-contrastive knowledge, DALL-E’s vision- generative knowledge, and GPT-3’s language-generative knowledge. Speciﬁcally, C",
+    "limits": "",
+    "conclusion": "We propose CaFo, a cascade of foundation models that com- prehends diverse knowledge from different pre-training and fol- lows the ‘Prompt, Generate, then Cache’ pipeline. We ﬁrst in- corporate the generative language model, GPT-3, for prompting CLIP with more semantic texts, and adopt DALL-E to expand the few-shot training data. Then, we adaptively fuse DINO with CLIP via a uniﬁed cache model. By collaboration, CaFo achieves state- of-the-art performance for few-shot learning on 11 datasets. Al- though CaFo has uniﬁed four types of pre-training, our future di- rection will focus on integrating more existing pre-",
+    "settings": {
+      "datasets": [
+        "ImageNet",
+        "AwA",
+        "EuroSAT",
+        "Cars",
+        "COCO",
+        "Pascal"
+      ],
+      "setting": "",
+      "backbones": [
+        "ResNet-50",
+        "ViT",
+        "CLIP",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 64,
+    "title": "Revisiting Logistic-softmax Likelihood in Bayesian",
+    "year": 2023,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2310.10379)",
+    "src": "科研/第五周/2310.10379v2.pdf",
+    "abstract": "Meta-learning has demonstrated promising results in few-shot classification (FSC) by learning to solve new problems using prior knowledge. Bayesian methods are effective at characterizing uncertainty in FSC, which is crucial in high-risk fields. In this context, the logistic-softmax likelihood is often employed as an alternative to the softmax likelihood in multi-class Gaussian process classification due to its conditional conjugacy property. However, the theoretical property of logistic- softmax is not clear and previous research indicated that the inherent uncertainty of logistic-softmax leads to suboptimal performance. To mitigate these issues, we revisit and redesign the logistic-softmax likelihood, which enables control of the a priori confidenc",
+    "limits": "While the logistic-softmax with temperature has proven to be theoretically superior to softmax in data modeling, its performance and suitability are only verified in Bayesian meta-learning, leading to certain limitations. Further research is necessary to explore the logistic-softmax function’s performance and adaptability to various domains and problem settings. 8 Conclusions In this paper, we introduce the logistic-softmax function with temperature which is simple yet highly effective in improving classification accuracy and uncertainty calibration. Furthermore, we delve into the theoretical property of the redesigned logistic-softmax function including both limiting behavior and data modeling capability. Moreover, we apply mean-field approximation ",
+    "conclusion": "In this paper, we introduce the logistic-softmax function with temperature which is simple yet highly effective in improving classification accuracy and uncertainty calibration. Furthermore, we delve into the theoretical property of the redesigned logistic-softmax function including both limiting behavior and data modeling capability. Moreover, we apply mean-field approximation for deep kernel based GP meta-learning for the first time. We also shed some light on the coordination problem between the inner loop and the outer loop that appeared in bi-level optimization. In the future, it is an interesting track to a",
+    "settings": {
+      "datasets": [
+        "ImageNet",
+        "CUB",
+        "Places"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "Conv4"
+      ]
+    }
+  },
+  {
+    "no": 65,
+    "title": "（中译）2310.10379v2的全文翻译",
+    "year": 2023,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2310.10379)",
+    "src": "科研/第五周/2310.10379v2的全文翻译.pdf",
+    "abstract": "元学习通过使用先验知识来学习解决新问题，在FSC (few-shot classification)中 显示出了令人鼓舞的结果。贝叶斯方法在表征FSC的不确定性方面是有效的， 这在高风险领域是至关重要的。在这种情况下，由于logistic-softmax似然的条件 共轭性，在多类高斯过程分类中经常被用作softmax似然的替代方法。然而， logisticsoftmax的理论性质并不清楚，先前的研究表明，logistic-softmax固有的 不确定性导致了次优的性能。为了缓解这些问题，我们重新审视并重新设计了 logistic-softmax似然，它可以通过温度参数控制先验置信水平。此外，我们从理 论上和经验上表明，softmax可以被视为logistic-softmax的一个特例，而logistic- softmax比softmax诱导了更大的数据分布家族。利用改进的logistic-softmax，我 们将数据增强技术集成到基于深度核的高斯过程元学习框架中，并推导出特定 任务更新的解析平均场近似。我们的方法产生了校准良好的不确定性估计，并 在标准基准数据集上取得了可比或更好的结果。代码可在https://github.com/ keanson/revisit-logistic-softmax上公开获取。 1 简介 元学习是指在给定一组共享共同结构的训练任务的情况下，快速学习新任务的能力[13;15;30]。 这个概念对于用很少的数据在计算上实现类似人类的性能至关重要，最近的算法已经在少射分 类和回归问题上取得了成功[15;18]。在处理有限的数据时，分析鲁棒的元学习方法至关重要， 这些方法可以正确处理上下文[1]中不可避免的不确定性。一些现有的研究表明，贝叶斯推理机 制提供了一种原则性的方",
+    "limits": "虽然带温度的logistic-softmax在数据建模方面理论上优于softmax，但其性能和适用性仅在贝叶 斯元学习中得到验证，因此存在一定的局限性。需要进一步的研究来探索logistic-softmax函数的 性能和对各种领域和问题设置的适应性。",
+    "conclusion": "在本文中，我们引入了带温度的logistic-softmax函数，该函数简单而高效地提高了分类精度和不 确定度的校准。此外，我们深入研究了重新设计的logistic-softmax函数的理论性质，包括限制行 为和数据建模能力。此外，我们首次将平均场近似应用于基于深度核的GP元学习。我们还揭示 了双级优化中出现的内环和外环之间的协调问题。在未来，将重新设计的logistic-softmax应用到 其他领域(如多标签分类)是一个有趣的轨道。 致谢和资金披露 国家自然科学基金项目(No. 62106121)、教育部人文社会科学重点研究院项目(No. 22JJD110001)、 中国人民大学世界一流大学(学科)建设专项基金(No. 62106121)资助。KYGJC2023012)，中国人 民大学公共计算云。 10",
+    "settings": {
+      "datasets": [
+        "ImageNet",
+        "CUB"
+      ],
+      "setting": "",
+      "backbones": [
+        "Conv4"
+      ]
+    }
+  },
+  {
+    "no": 66,
+    "title": "Understanding Cross-Domain Few-Shot Learning",
+    "year": 2020,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2006.09882)",
+    "src": "科研/第六周/2202.01339v3.pdf",
+    "abstract": "Cross-domain few-shot learning (CD-FSL) has drawn increasing attention for handling large differences between the source and target domains–an important concern in real-world scenarios. To overcome these large differences, recent works have considered exploiting small-scale unlabeled data from the target domain during the pre-training stage. This data enables self-supervised pre-training on the target domain, in addition to supervised pre-training on the source domain. In this paper, we empirically investigate which pre-training is preferred based on domain similarity and few-shot difﬁculty of the target domain. We discover that the performance gain of self-supervised pre-training over supervised pre-training becomes large when the target domain is d",
+    "limits": "Figure 10 shows the performance of SL and SSL for three source datasets and eight target datasets, according to domain similarity. Across all source datasets, we consistently ﬁnd that domain similarity alone is not sufﬁcient to explain the relative performance of SL, compared to SSL. As mentioned in Section 5, we observe that SSL can outperform SL even when domain similarity is large, as highlighted by the difference between Places and CUB shown in Figures 10(a,b) for ImageNet, which are identical to Figures 2(a,b) in the main paper. Similar observations are made between EuroSAT and CUB for tieredImageNet in Figures 10(c,d), and between Places and CUB for miniImageNet in Figures 10(e,f). Places (0.834) CUB (0.828) Cars (0.818) Plantae (0.816) EuroSAT",
+    "conclusion": "We established a thorough empirical understanding of CD-FSL. Our work is a pioneering study that unveils hidden ﬁndings in the empirical use of CD-FSL. We believe it can inspire subsequent studies like theoretical analysis, which our paper did not cover. In particular, we focused on the effectiveness of SL, SSL, and MSL, which can be realized with single- and two-stage pre-training schemes. We (1) observed that their performances are closely related to domain similarity between the source and target datasets and few-shot difﬁculty of the target dataset, and (2) proposed how they can be effectively combined for pr",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "tieredImageNet",
+        "ImageNet",
+        "CUB",
+        "EuroSAT",
+        "Cars"
+      ],
+      "setting": "5-way 1-shot",
+      "backbones": [
+        "ResNet-18",
+        "ViT",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 67,
+    "title": "Angular Isotonic Loss Guided Multi-Layer Integration for Few-Shot Fine-Grained Image Classification",
+    "year": 2020,
+    "family": "Model-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2003.04390)",
+    "src": "科研/第六周/Angular_Isotonic_Loss_Guided_Multi-Layer_Integration_for_Few-Shot_Fine-Grained_Image_Classification.pdf",
+    "abstract": "— Recent research on few-shot fine-grained image classification (FSFG) has predominantly focused on extracting discriminative features. The limited attention paid to the role of loss functions has resulted in weaker preservation of similarity relationships between query and support instances, thereby potentially limiting the performance of FSFG. In this regard, we analyze the limitations of widely adopted cross-entropy loss and introduce a novel Angular ISotonic (AIS) loss. The AIS loss introduces an angular margin to constrain the prototypes to maintain a certain distance from a pre-set threshold. It guides the model to converge more stably, learn clearer boundaries among highly similar classes, and achieve higher accuracy faster with limited instan",
+    "limits": "of the widely adopted cross-entropy loss function and propose a novel AIS loss for the FSFG problem. According to our experiments, the proposed AIS loss can effectively guide the model to converge more stably and accurately with limited fine- grained instances. It is more suitable for the FSFG problem than other loss functions and improves the performance significantly. • A MLI network is proposed based on a novel cross-layer integration strategy for providing embedding vectors with more fine-grained information to ensure the superiority of the AIS loss, further expanding the feature space for classification. In comparison to classical multi-layer fusion strategies, it attains markedly superior results in the FSFG problem. • Extensive experiments hav",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "CUB",
+        "AwA",
+        "Stanford",
+        "Places"
+      ],
+      "setting": "5-way 1-shot",
+      "backbones": [
+        "ResNet-12",
+        "ResNet-50",
+        "ViT",
+        "Conv-4"
+      ]
+    }
+  },
+  {
+    "no": 68,
+    "title": "Few-Shot Object Detection via Knowledge Transfer",
+    "year": 2016,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1612.04844)",
+    "src": "科研/第六周/Few-Shot_Object_Detection_via_Knowledge_Transfer.pdf",
+    "abstract": "—Conventional methods for object detection usually require substantial amounts of training data and annotated bounding boxes. If there are only a few training data and annotations, the object detectors easily overﬁt and fail to gener- alize. It exposes the practical weakness of the object detectors. On the other hand, human can easily master new reasoning rules with only a few demonstrations using previously learned knowledge. In this paper, we introduce a few-shot object detection via knowledge transfer, which aims to detect objects from a few training examples. Central to our method is prototypical knowledge transfer with an attached meta-learner. The meta- learner takes support set images that include the few examples of the novel categories and b",
+    "limits": "heavily annotated labels. For object detection, annotating the data is very expensive, as it requires not only identifying the categorical labels for all objects in the image but also providing accurate localization information through bounding box coordinates. This warrants a demand for effective object This work was supported by Institute for Information & communica- tions Technology Planning & Evaluation(IITP) grant funded by the Korea government(MSIT) (No. 2017-0-01779, A machine learning and statistical inference framework for explainable artiﬁcial intelligence; No. 2019-0-01371, Development of brain-inspired AI with human-like intelligence; No. 2019-0- 00079, Artiﬁcial Intelligence Graduate School Program(Korea University)). detectors that can ",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "Pascal",
+        "VOC"
+      ],
+      "setting": "",
+      "backbones": []
+    }
+  },
+  {
+    "no": 69,
+    "title": "Matching Networks for One Shot Learning",
+    "year": 2016,
+    "family": "Model-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1606.04080)",
+    "src": "科研/第七周/1606.04080v1.pdf",
+    "abstract": "Learning from a few examples remains a key challenge in machine learning. Despite recent advances in important domains such as vision and language, the standard supervised deep learning paradigm does not offer a satisfactory solution for learning new concepts rapidly from little data. In this work, we employ ideas from metric learning based on deep neural features and from recent advances that augment neural networks with external memories. Our framework learns a network that maps a small labelled support set and an unlabelled example to its label, obviating the need for ﬁne-tuning to adapt to new class types. We then deﬁne one-shot learning problems on vision (using Omniglot, ImageNet) and language tasks. Our algorithm improves one-shot accuracy on ",
+    "limits": "",
+    "conclusion": "In this paper we introduced Matching Networks, a new neural architecture that, by way of its corresponding training regime, is capable of state-of-the-art performance on a variety of one-shot classiﬁcation tasks. There are a few key insights in this work. Firstly, one-shot learning is much easier if you train the network to do one-shot learning. Secondly, non-parametric structures in a neural network make it easier for networks to remember and adapt to new training sets in the same tasks. Combining these observations together yields Matching Networks. Further, we have deﬁned new one-shot tasks on ImageNet, a redu",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "Omniglot",
+        "CUB",
+        "AwA",
+        "COCO"
+      ],
+      "setting": "5-way 1-shot",
+      "backbones": [
+        "ViT"
+      ]
+    }
+  },
+  {
+    "no": 70,
+    "title": "Meta R-CNN : Towards General Solver for Instance-level Few-shot Learning",
+    "year": 2019,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1909.13032)",
+    "src": "科研/第七周/Meta R-CNN   Towards General Solver for Instance-levelLow-shot Learning [arXiv].pdf",
+    "abstract": "Resembling the rapid learningcapability of human, few- shot learning empowers vision systems to understand new concepts by trainingwith few samples. Leading approaches derived from meta-learning on images with a single visual object. Obfuscated by a complex background and multiple objects in one image, they are hard to promote the research of few-shot object detection/segmentation. In this work, we present a ﬂexible and general methodology to achieve these tasks. Our work extends Faster /Mask R-CNN by propos- ing meta-learning over RoI (Region-of-Interest) features in- stead of a full image feature. This simple spirit disentan- gles multi-object information merged with the background, without bells and whistles, enabling Faster /Mask R-CNN turn into ",
+    "limits": "Few-shot object detection/ segmentation are very valu- able as their successes would lead to an extensive variety of visual tasks generalizing to newly-emerged concepts with- out heavily consuming labor annotation. Our work takes an insightful step towards the successes by proposing a ﬂexi- ble and simple yet effective framework, e.g., Meta R-CNN. Standing on the shoulders of Faster/ Mask R-CNN, Meta R-CNN overcomes the shared weakness of existing meta- learning algorithms that almost disable to recognize the se- mantic information entangled with multiple objects. Simul- taneously, it endows traditional Faster/ Mask R-CNN with the generalization capability in front of few-shot objects in novel classes. It is lightweight, plug-and-play, and performs i",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "AwA",
+        "Places",
+        "COCO",
+        "Pascal",
+        "VOC"
+      ],
+      "setting": "",
+      "backbones": [
+        "ResNet-50",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 71,
+    "title": "Task-Adaptive Prompted Transformer for Cross-Domain Few-Shot Learning",
+    "year": 2024,
+    "family": "Model-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:2001.07926)",
+    "src": "科研/第八周/09068-AAAI24.WuJ.pdf",
+    "abstract": "Cross-Domain Few-Shot Learning (CD-FSL) aims at recog- nizing samples in novel classes from unseen domains that are vastly different from training classes, with few labeled samples. However, the large domain gap between training and novel classes makes previous FSL methods perform poorly. To address this issue, we propose MetaPrompt, a Task-adaptive Prompted Transformer model for CD-FSL, by jointly exploiting prompt learning and the parameter gener- ation framework. The proposed MetaPrompt enjoys several merits. First, a task-conditioned prompt generator is estab- lished upon attention mechanisms. It can ﬂexibly produce a task-adaptive prompt with arbitrary length for unseen tasks, by selectively gathering task characteristics from the con- textualiz",
+    "limits": "we propose MetaPrompt, a Task-adaptive Prompted Transformer model for CD-FSL, by jointly exploiting the prompt learning and the task-conditioned parameter generation The Thirty-Eighth AAAI Conference on Artiﬁcial Intelligence (AAAI-24) 6012",
+    "conclusion": "We propose a Task-adaptive Prompted Transformer for CD- FSL. We design a task-conditioned prompt generator to gen- erate a task-adaptive prompt from the contextualized task information, which could instruct the model to adapt to un- seen domains even under the large domain gap. Experiments show the effectiveness of our proposed method. The Thirty-Eighth AAAI Conference on Artiﬁcial Intelligence (AAAI-24) 6018",
+    "settings": {
+      "datasets": [
+        "AwA",
+        "COCO"
+      ],
+      "setting": "",
+      "backbones": [
+        "ResNet-18",
+        "ViT"
+      ]
+    }
+  },
+  {
+    "no": 72,
+    "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
+    "year": 2017,
+    "family": "Optimization-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1703.03400)",
+    "src": "科研/第八周/1703.03400v3.pdf",
+    "abstract": "We propose an algorithm for meta-learning that is model-agnostic, in the sense that it is com- patible with any model trained with gradient de- scent and applicable to a variety of different learning problems, including classiﬁcation, re- gression, and reinforcement learning. The goal of meta-learning is to train a model on a vari- ety of learning tasks, such that it can solve new learning tasks using only a small number of train- ing samples. In our approach, the parameters of the model are explicitly trained such that a small number of gradient steps with a small amount of training data from a new task will produce good generalization performance on that task. In effect, our method trains the model to be easy to ﬁne-tune. We demonstrate that this a",
+    "limits": "We introduced a meta-learning method based on learning easily adaptable model parameters through gradient de- scent. Our approach has a number of beneﬁts. It is simple and does not introduce any learned parameters for meta- learning. It can be combined with any model representation that is amenable to gradient-based training, and any differ- entiable objective, including classiﬁcation, regression, and reinforcement learning. Lastly, since our method merely produces a weight initialization, adaptation can be per- formed with any amount of data and any number of gra- dient steps, though we demonstrate state-of-the-art results on classiﬁcation with only one or ﬁve examples per class. We also show that our method can adapt an RL agent using policy gradie",
+    "conclusion": "",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "Omniglot",
+        "AwA",
+        "Pascal"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT",
+        "CLIP",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 73,
+    "title": "Prototypical Networks for Few-shot Learning",
+    "year": 2017,
+    "family": "Metric-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1703.05175)",
+    "src": "科研/第八周/1703.05175v2.pdf",
+    "abstract": "We propose prototypical networks for the problem of few-shot classiﬁcation, where a classiﬁer must generalize to new classes not seen in the training set, given only a small number of examples of each new class. Prototypical networks learn a metric space in which classiﬁcation can be performed by computing distances to prototype representations of each class. Compared to recent approaches for few-shot learning, they reﬂect a simpler inductive bias that is beneﬁcial in this limited-data regime, and achieve excellent results. We provide an analysis showing that some simple design decisions can yield substantial improvements over recent approaches involving complicated architectural choices and meta-learning. We further extend prototypical networks to z",
+    "limits": "",
+    "conclusion": "We have proposed a simple method called prototypical networks for few-shot learning based on the idea that we can represent each class by the mean of its examples in a representation space learned by a neural network. We train these networks to speciﬁcally perform well in the few-shot setting by using episodic training. The approach is far simpler and more efﬁcient than recent meta-learning approaches, and produces state-of-the-art results even without sophisticated extensions developed for matching networks (although these can be applied to prototypical nets as well). We show how performance can be greatly impro",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "Omniglot",
+        "CUB"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT"
+      ]
+    }
+  },
+  {
+    "no": 74,
+    "title": "A CLOSER LOOK AT FEW-SHOT CLASSIFICATION",
+    "year": 2019,
+    "family": "Generation-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1904.04232)",
+    "src": "科研/第八周/1904.04232v2.pdf",
+    "abstract": "Few-shot classiﬁcation aims to learn a classiﬁer to recognize unseen classes during training with limited labeled examples. While signiﬁcant progress has been made, the growing complexity of network designs, meta-learning algorithms, and differ- ences in implementation details make a fair comparison difﬁcult. In this paper, we present 1) a consistent comparative analysis of several representative few-shot classiﬁcation algorithms, with results showing that deeper backbones signiﬁcantly reduce the performance differences among methods on datasets with limited do- main differences, 2) a modiﬁed baseline method that surprisingly achieves com- petitive performance when compared with the state-of-the-art on both the mini- ImageNet and the CUB datasets, an",
+    "limits": "While many few-shot classiﬁcation algorithms have reported improved performance over the state-of-the-art, there are two main challenges that prevent us from making a fair compari- son and measuring the actual progress. First, the discrepancy of the implementation details among multiple few-shot learning algorithms obscures the relative performance gain. The performance of 1 arXiv:1904.04232v2 [cs.CV] 12 Jan 2020",
+    "conclusion": "In this paper, we have investigated the limits of the standard evaluation setting for few-shot classi- ﬁcation. Through comparing methods on a common ground, our results show that the Baseline++ model is competitive to state of art under standard conditions, and the Baseline model achieves competitive performance with recent state-of-the-art meta-learning algorithms on both CUB and mini-ImageNet benchmark datasets when using a deeper feature backbone. Surprisingly, the Base- line compares favorably against all the evaluated meta-learning algorithms under a realistic scenario where there exists domain shift betwee",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "Omniglot",
+        "CUB",
+        "Places"
+      ],
+      "setting": "",
+      "backbones": [
+        "ResNet-18",
+        "Conv-4",
+        "Conv4",
+        "BERT"
+      ]
+    }
+  },
+  {
+    "no": 75,
+    "title": "Task-Adaptive Prompted Transformer for Cross-Domain Few-Shot Learning 双模式研读报告",
+    "year": 2019,
+    "family": "Model-based",
+    "cat": "paper",
+    "kind": "研究论文",
+    "venue": "arXiv 预印本 (arXiv:1903.03096)",
+    "src": "科研/第八周/MetaPrompt_CDFSL_研读报告.md",
+    "abstract": "(Structured Abstract) | 维度 | 内容 | |---|---| | **背景/目标** | 跨域少样本学习（Cross-Domain Few-Shot Learning, CD-FSL）旨在从与训练类别差异巨大的未见域中识别新类别的样本，但训练类与新类之间的大域间隙使传统少样本学习方法表现不佳。本研究旨在通过联合利用提示学习（prompt learning）和参数生成框架，提出一种任务自适应提示Transformer模型（MetaPrompt），以解决CD-FSL中的域间隙问题。 | | **方法** | 研究提出MetaPrompt框架，包含两个核心模块：（1）任务条件提示生成器（Task-conditioned Prompt Generator），基于注意力机制构建，能够从上下文化的支持嵌入中选择性地收集任务特征，灵活生成任意长度的任务自适应提示；（2）任务自适应提示Transformer（Task-adaptive Prompted Transformer），将生成的提示附加到Vision Transformer（ViT）骨干网络上，促进快速任务适应，引导任务无关表示融入任务知识。实验在Meta-Dataset基准上进行评估。 | | **结果** | 在Meta-Dataset基准上的广泛实验表明，MetaPrompt在13个数据集中的8个数据集上取得最优结果，总体平均准确率达到86.0%，比现有最先进方法高出2.2%。特别是在未见域（out-of-domain）数据集上，MetaPrompt的表现显著优于先前最佳方法（+3.1%），在COCO数据集上提升4.6%，在CF100数据集上提升4.9%。消融实验验证了各组件的有效性：提示生成器带来3%的域内提升和8.9",
+    "limits": "**局限性**： 1. **依赖预训练ViT骨干网络**：MetaPrompt的性能依赖于预训练的ViT骨干网络，虽然实验显示方法在不同骨干网络上均有效，但预训练质量仍然影响最终性能。 2. **提示长度和插入位置的敏感性**：虽然实验显示性能对提示长度相对鲁棒，但提示插入位置对性能有较大影响。将提示插入浅层（第1层）效果最好，插入深层时性能下降，这限制了提示应用的灵活性。",
+    "conclusion": "本研究提出了MetaPrompt，一种任务自适应提示Transformer模型，用于跨域少样本学习。通过联合利用提示学习和参数生成框架，MetaPrompt设计了任务条件提示生成器从上下文化任务信息中生成任务自适应提示，能够在大域间隙下指导模型适应未见域。 主要贡献包括：（1）提出了首个将基于提示的参数生成机制应用于CD-FSL的工作；（2）设计了任务条件提示生成器，通过类感知自注意力和任务感知交叉注意力层，从支持嵌入中灵活生成任意长度的任务自适应提示；（3）在Meta-Dataset基准上取得了SOTA性能，总体平均准确率达到86.0%，特别是在未见域上表现出色。 实验证明了所提方法的有效性，消融实验验证了各组件的贡献，与提示微调策略的比较显示了MetaPrompt的优越性，不同预训练骨干网络的实验证明了方法的通用性。MetaPrompt为跨域少样本学习提供了一种高效、灵活且强大的解决方案。 ---",
+    "settings": {
+      "datasets": [
+        "miniImageNet",
+        "ImageNet",
+        "CIFAR-100",
+        "Omniglot",
+        "AwA",
+        "COCO"
+      ],
+      "setting": "",
+      "backbones": [
+        "ViT"
+      ]
+    }
+  }
+]

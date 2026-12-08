@@ -1,0 +1,140 @@
+知识库网页: http://127.0.0.1:8765
+ * Serving Flask app 'server'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:8765
+Press CTRL+C to quit
+127.0.0.1 - - [29/Nov/2026 12:32:41] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [29/Nov/2026 12:32:41] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:32:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:32:52] "GET /api/search?q=跨域小样本&k=2 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:32:57] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [29/Nov/2026 12:32:57] "GET /api/stats HTTP/1.1" 200 -
+知识库网页: http://127.0.0.1:8765
+ * Serving Flask app 'server'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:8765
+Press CTRL+C to quit
+127.0.0.1 - - [29/Nov/2026 12:33:20] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [29/Nov/2026 12:33:20] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:33:33] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [29/Nov/2026 12:33:33] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:33:42] "GET / HTTP/1.1" 200 -
+知识库网页: http://127.0.0.1:8765
+ * Serving Flask app 'server'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:8765
+Press CTRL+C to quit
+127.0.0.1 - - [29/Nov/2026 12:34:13] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [29/Nov/2026 12:34:13] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:34:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:34:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:27] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [29/Nov/2026 12:36:28] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:33] "GET /api/search?q=F&k=20 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:33] "GET /api/search?q=F&k=20 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:35] "GET /api/doc?path=90%20Sources/导入全文/010%20CNKI-20260725152953978.md HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:44] "GET /api/search?q=F&k=20&type=paper HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:45] "GET /api/search?q=F&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:47] "GET /api/doc?path=20%20Methods/Optimization-based%20优化基础.md HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:49] "GET /api/doc?path=20%20Methods/Metric-based%20度量学习.md HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:50] "GET /api/doc?path=20%20Methods/Optimization-based%20优化基础.md HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:51] "GET /api/doc?path=20%20Methods/Metric-based%20度量学习.md HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:51] "GET /api/doc?path=20%20Methods/Optimization-based%20优化基础.md HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:52] "GET /api/doc?path=20%20Methods/Generation-based%20生成式增强.md HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:52] "GET /api/doc?path=20%20Methods/Model-based%20模型与上下文.md HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:53] "GET /api/search?q=F&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:54] "GET /api/doc?path=20%20Methods/Optimization-based%20优化基础.md HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:36:55] "GET /api/search?q=F&k=20&type=method&family=Metric-based HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 12:40:34] "GET /api/doc?path=90%20Sources/收件箱导入记录.md HTTP/1.1" 200 -
+知识库网页: http://127.0.0.1:8765
+ * Serving Flask app 'server'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:8765
+Press CTRL+C to quit
+127.0.0.1 - - [29/Nov/2026 18:02:07] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [29/Nov/2026 18:02:07] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 18:02:07] "GET /favicon.ico HTTP/1.1" 404 -
+知识库网页: http://127.0.0.1:8765
+ * Serving Flask app 'server'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:8765
+Press CTRL+C to quit
+127.0.0.1 - - [30/Nov/2026 11:18:24] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [30/Nov/2026 11:18:24] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:24] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [30/Nov/2026 11:18:30] "GET /api/search?q=M&k=20 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:30] "GET /api/search?q=M&k=20 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:31] "GET /api/doc?path=90%20Sources/导入全文/078%20MaPLe%20Multi-modal%20Prompt%20Learning.md HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:33] "GET /api/search?q=M&k=20 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:41] "GET /api/search?q=M&k=20 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:41] "GET /api/search?q=M&k=20&family=Metric-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:42] "GET /api/search?q=M&k=20&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:42] "GET /api/doc?path=10%20Papers/15%20Pain%20Assessment.md HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:46] "GET /api/search?q=2024-2026+小样本学习调研报告%234.1.1+个性化疼痛评估&k=20&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:48] "GET /api/doc?path=10%20Papers/15%20Pain%20Assessment.md HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:49] "GET /api/search?q=Optimization-based+优化基础&k=20&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:50] "GET /api/search?q=医疗健康&k=20&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:51] "GET /api/search?q=医疗健康&k=20&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:51] "GET /api/search?q=10+ACSESS&k=20&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:52] "GET /api/search?q=23+Less+is+More&k=20&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:52] "GET /api/search?q=2024-2026+小样本学习调研报告%234.1.1+个性化疼痛评估&k=20&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:55] "GET /api/search?q=2024-2026+小样本学习调研报告%234.1.1+个性化疼痛评估&k=20&family=Metric-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:55] "GET /api/search?q=2024-2026+小样本学习调研报告%234.1.1+个性化疼痛评估&k=20 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:56] "GET /api/search?q=2024-2026+小样本学习调研报告%234.1.1+个性化疼痛评估&k=20&type=concept HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:56] "GET /api/search?q=2024-2026+小样本学习调研报告%234.1.1+个性化疼痛评估&k=20&type=domain HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:56] "GET /api/search?q=2024-2026+小样本学习调研报告%234.1.1+个性化疼痛评估&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:57] "GET /api/search?q=2024-2026+小样本学习调研报告%234.1.1+个性化疼痛评估&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:18:58] "GET /api/doc?path=20%20Methods/Model-based%20模型与上下文.md HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:01] "GET /api/search?q=02+FewMMBench&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:03] "GET /api/doc?path=20%20Methods/Model-based%20模型与上下文.md HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:08] "GET /api/search?q=02+FewMMBench&k=20&type=domain HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:09] "GET /api/search?q=02+FewMMBench&k=20&type=concept HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:09] "GET /api/search?q=02+FewMMBench&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:10] "GET /api/search?q=02+FewMMBench&k=20&type=paper HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:10] "GET /api/search?q=02+FewMMBench&k=20 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:11] "GET /api/search?q=02+FewMMBench&k=20&type=paper HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:11] "GET /api/search?q=02+FewMMBench&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:12] "GET /api/search?q=02+FewMMBench&k=20&type=concept HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:12] "GET /api/search?q=02+FewMMBench&k=20&type=domain HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:13] "GET /api/search?q=02+FewMMBench&k=20&type=domain HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:13] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:13] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Metric-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:14] "GET /api/search?q=02+FewMMBench&k=20&type=domain HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:14] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Metric-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:15] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:15] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Model-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:15] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:16] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Metric-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:16] "GET /api/search?q=02+FewMMBench&k=20&type=domain HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:17] "GET /api/search?q=02+FewMMBench&k=20&type=domain HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:17] "GET /api/search?q=02+FewMMBench&k=20&type=concept HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:18] "GET /api/search?q=02+FewMMBench&k=20&type=concept HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:18] "GET /api/search?q=02+FewMMBench&k=20&type=paper HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:18] "GET /api/search?q=02+FewMMBench&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:19] "GET /api/search?q=02+FewMMBench&k=20 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:19] "GET /api/search?q=02+FewMMBench&k=20&type=paper HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:19] "GET /api/search?q=02+FewMMBench&k=20&type=paper HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:20] "GET /api/search?q=02+FewMMBench&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:20] "GET /api/search?q=02+FewMMBench&k=20&type=concept HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:21] "GET /api/search?q=02+FewMMBench&k=20&type=domain HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:21] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Metric-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:22] "GET /api/search?q=02+FewMMBench&k=20&type=domain HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:22] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Metric-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:22] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:22] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Model-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:23] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Model-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:23] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Generation-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:23] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Model-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:23] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Optimization-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:24] "GET /api/search?q=02+FewMMBench&k=20&type=domain&family=Metric-based HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:24] "GET /api/search?q=02+FewMMBench&k=20&type=domain HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:25] "GET /api/search?q=02+FewMMBench&k=20&type=concept HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:25] "GET /api/search?q=02+FewMMBench&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:26] "GET /api/search?q=02+FewMMBench&k=20&type=method HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:26] "GET /api/search?q=02+FewMMBench&k=20&type=paper HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:19:26] "GET /api/search?q=02+FewMMBench&k=20 HTTP/1.1" 200 -

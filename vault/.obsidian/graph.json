@@ -1,0 +1,51 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "path:\"10 Papers\"",
+      "color": {
+        "a": 1,
+        "rgb": 3899126
+      }
+    },
+    {
+      "query": "path:\"20 Methods\"",
+      "color": {
+        "a": 1,
+        "rgb": 9134838
+      }
+    },
+    {
+      "query": "path:\"30 Concepts\"",
+      "color": {
+        "a": 1,
+        "rgb": 16090635
+      }
+    },
+    {
+      "query": "path:\"40 Domains\"",
+      "color": {
+        "a": 1,
+        "rgb": 1097601
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.5,
+  "repelStrength": 11,
+  "linkStrength": 1,
+  "linkDistance": 240,
+  "scale": 1.4769860980686464,
+  "close": true
+}

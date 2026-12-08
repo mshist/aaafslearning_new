@@ -1,0 +1,15 @@
+{
+  "attachmentFolderPath": "_attachments",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00 Inbox",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": false,
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "promptDelete": true,
+  "trashOption": "local",
+  "showFrontmatter": true,
+  "livePreview": true,
+  "defaultViewMode": "source"
+}

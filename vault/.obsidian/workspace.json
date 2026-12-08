@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "b062152d202a15c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "38441822a09ab4a0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "39cd2f081a9e6b44",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "11 Imported Papers/076 Conditional Prompt Learning.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "076 Conditional Prompt Learning"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1d77bbd0a7ed3f54",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb917e6e6cfcb3b5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2399eb7299c20a65",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "0017336928a0140b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "coop",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "1879da0dd65f6311",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b25238409f789a7c",
+    "type": "split",
+    "children": [
+      {
+        "id": "5b8773b5ec50b01a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "20681f1f5bb25690",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "10 Papers/01 Good Enough Embedding.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "4bd79b92fa1937ea",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "6bf32766e8a131fc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "cebbc5320407654a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "3fc71187d44a788e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "39cd2f081a9e6b44",
+  "lastOpenFiles": [
+    "00 阅读队列.md",
+    "🏠 首页.md",
+    "50 Notes/CoOp 收益饱和律 实验笔记.md",
+    "📄 论文原件.md",
+    "11 Imported Papers/005 Matching Networks for One Shot Learning.md",
+    "20 Methods/Metric-based 度量学习.md",
+    "11 Imported Papers/017 人脸识别中的特征提取与度量学习算法研究.md",
+    "50 Notes/ProKeR 精读笔记.md",
+    "📊 论文方法数据库.base",
+    "📐 公式词典/ƒ01 距离与相似度.md",
+    "📐 公式词典.md",
+    "📐 数学预备.md",
+    "11 Imported Papers/079 Learning to Prompt for Vision-Language.md",
+    "_attachments/小样本学习论文/科研/第2周/基于深度网络的快速少样本学习算法_代磊超.pdf",
+    "10 Papers/01 Good Enough Embedding.md",
+    "未命名 3.canvas",
+    "未命名 2.canvas",
+    "未命名 1.canvas",
+    "未命名.base",
+    "未命名.canvas",
+    "90 Sources/2024-2026 小样本学习调研报告.md",
+    "60 Reviews/论文适用性判断.md",
+    "10 Papers/02 FewMMBench.md",
+    "10 Papers/19 PointRFT.md",
+    "90 Sources/导入全文/072 Model-Agnostic Meta-Learning for Fast Ad.md",
+    "90 Sources/导入全文/061 面向异构人脸识别的跨模态度量学习研究.md",
+    "_templates/概念.md",
+    "20 Methods/Generation-based 生成式增强.md",
+    "10 Papers/20 Skeleton GenAug.md",
+    "10 Papers/08 Neural Force Field.md",
+    "30 Concepts/物理推理.md",
+    "40 Domains/物理推理.md",
+    "30 Concepts/神经常微分方程 NODE.md",
+    "media/media",
+    "media",
+    "_attachments/小样本学习论文/科研/第一周/优化版_智慧烧结低碳排放的过程调控数学模型.pdf",
+    "_attachments/收件箱/PCCS_prototype_calibration.pdf",
+    "_attachments/收件箱"
+  ]
+}

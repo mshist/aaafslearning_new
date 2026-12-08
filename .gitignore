@@ -1,0 +1,6 @@
+# 大文件：论文附件与嵌入模型（不纳入版本控制）
+vault/_attachments/
+kb_data/models/
+
+# 本地工作区配置
+.workbuddy/

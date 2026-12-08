@@ -1,0 +1,10 @@
+{
+  "accentColor": "#3b82f6",
+  "theme": "moonstone",
+  "baseFontSize": 16,
+  "cssTheme": "",
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "pdf-tall"
+  ]
+}
