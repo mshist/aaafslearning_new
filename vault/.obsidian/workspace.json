@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "11 Imported Papers/076 Conditional Prompt Learning.md",
+                "file": "20 Methods/Model-based 模型与上下文.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "076 Conditional Prompt Learning"
+              "title": "Model-based 模型与上下文"
             }
           }
         ]
@@ -79,8 +79,7 @@
               "title": "书签"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -188,25 +187,31 @@
   },
   "active": "39cd2f081a9e6b44",
   "lastOpenFiles": [
-    "00 阅读队列.md",
-    "🏠 首页.md",
-    "50 Notes/CoOp 收益饱和律 实验笔记.md",
-    "📄 论文原件.md",
-    "11 Imported Papers/005 Matching Networks for One Shot Learning.md",
     "20 Methods/Metric-based 度量学习.md",
-    "11 Imported Papers/017 人脸识别中的特征提取与度量学习算法研究.md",
-    "50 Notes/ProKeR 精读笔记.md",
+    "20 Methods/Generation-based 生成式增强.md",
     "📊 论文方法数据库.base",
-    "📐 公式词典/ƒ01 距离与相似度.md",
+    "📄 论文原件.md",
+    "🏠 首页.md",
+    "10 Papers/10 ACSESS.md",
+    "10 Papers/08 Neural Force Field.md",
+    "40 Domains/动作识别.md",
     "📐 公式词典.md",
     "📐 数学预备.md",
+    "📚 论文索引.md",
+    "未命名.base",
+    "11 Imported Papers/076 Conditional Prompt Learning.md",
+    "00 阅读队列.md",
+    "50 Notes/CoOp 收益饱和律 实验笔记.md",
+    "11 Imported Papers/005 Matching Networks for One Shot Learning.md",
+    "11 Imported Papers/017 人脸识别中的特征提取与度量学习算法研究.md",
+    "50 Notes/ProKeR 精读笔记.md",
+    "📐 公式词典/ƒ01 距离与相似度.md",
     "11 Imported Papers/079 Learning to Prompt for Vision-Language.md",
     "_attachments/小样本学习论文/科研/第2周/基于深度网络的快速少样本学习算法_代磊超.pdf",
     "10 Papers/01 Good Enough Embedding.md",
     "未命名 3.canvas",
     "未命名 2.canvas",
     "未命名 1.canvas",
-    "未命名.base",
     "未命名.canvas",
     "90 Sources/2024-2026 小样本学习调研报告.md",
     "60 Reviews/论文适用性判断.md",
@@ -215,12 +220,6 @@
     "90 Sources/导入全文/072 Model-Agnostic Meta-Learning for Fast Ad.md",
     "90 Sources/导入全文/061 面向异构人脸识别的跨模态度量学习研究.md",
     "_templates/概念.md",
-    "20 Methods/Generation-based 生成式增强.md",
-    "10 Papers/20 Skeleton GenAug.md",
-    "10 Papers/08 Neural Force Field.md",
-    "30 Concepts/物理推理.md",
-    "40 Domains/物理推理.md",
-    "30 Concepts/神经常微分方程 NODE.md",
     "media/media",
     "media",
     "_attachments/小样本学习论文/科研/第一周/优化版_智慧烧结低碳排放的过程调控数学模型.pdf",

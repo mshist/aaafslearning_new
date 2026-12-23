@@ -2,7 +2,7 @@
 type: method
 title: "Metric-based 度量学习"
 family: "Metric-based"
-count: 20
+count: 25
 tags: [method]
 created: 2026-11-30
 ---
@@ -16,17 +16,18 @@ created: 2026-11-30
 
 假设“好的特征空间”本身就是分类器：只要嵌入足够 discriminative，少量支持样本就够用，不需要再更新参数。
 
-## 本路线论文（20 篇）
+## 本路线论文（25 篇）
 
-### 报告派生卡（5 篇）
+### 报告派生卡（6 篇）
 
 - [[01 Good Enough Embedding]] — 冻结DINOv2-L特征+k-NN，PCA/ICA流形细化
 - [[04 Cross-Modal Flows]] — 跨模态速度场流匹配多步对齐
 - [[13 IPEC]] — 测试时增量原型增强+双重过滤
 - [[17 SetFit Bug Report]] — SetFit对比学习+参数高效微调
 - [[18 SAMPLE-SELECT]] — 样本条件化固定预算特征掩码
+- [[28 SemFew Semantic-Aided Few-Shot]] — WordNet定义+GPT-3.5语义进化生成描述，两层SemAlign重构类原型
 
-### 导入卡（15 篇）
+### 导入卡（19 篇）
 
 - [[017 人脸识别中的特征提取与度量学习算法研究]] — 原件为 CAJ 扫描版，未抽出正文，只能给出题目层面的定位：人脸特征提取 + 度量学习
 - [[028 基于度量元学习的小样本绝缘子缺陷图像分类]] — 原件为 CAJ 扫描版，未抽出正文，只能定位到：度量元学习用于绝缘子缺陷图像分类
@@ -43,6 +44,10 @@ created: 2026-11-30
 - [[061 面向异构人脸识别的跨模态度量学习研究]] — 问题：异构人脸（近红外/可见光、素描/照片、低/高分辨率）之间的模态干扰
 - [[068 Few-Shot Object Detection via Knowledge]] — 把已学类别的检测知识（权重/特征）迁移到新类，缓解小样本过拟合
 - [[073 Prototypical Networks for Few-shot Learn]] — 每类的原型 = 支持样本嵌入的均值
+- [[081 Accepted 2 July 2025 Published online 31]] — 以 ImageNet 预训练的 ShuffleNetV2 为骨干，叠加 CSASFF 跨尺度自适应空间融合与 LEAM 轻量注意力，再用原型网络欧氏距离分类。
+- [[084 Prune-FSL Pruning-Based Lightweight]] — 以 DeepEMD 度量元学习训练作物病害模型，用 BN γ 系数做通道剪枝，并比较稀疏预训练后剪枝与元学习后剪枝两种策略。
+- [[086 Revisiting Prototypical Network for Cross]] — 建立全局与局部裁剪双分支原型网络，用自图/跨图局部-全局知识蒸馏与局部分支 EMA 更新，促使模型学习跨域可迁移语义特征。
+- [[088 A Novel Lightweight Multi-Scale Branching]] — 设计 Sum12 多尺度分支卷积编码器：七条并行卷积分支的核尺寸组合之和均为 12，分支输出中心裁剪后逐元素平均，再交原型网络分类。
 
 ## 优势
 

@@ -2,7 +2,7 @@
 type: method
 title: "Model-based 模型与上下文"
 family: "Model-based"
-count: 18
+count: 20
 tags: [method]
 created: 2026-11-30
 ---
@@ -16,9 +16,9 @@ created: 2026-11-30
 
 假设大模型已经“会”，任务只是把它已有的能力引导出来；不需要新增参数，只需要好的提示/上下文/结构。
 
-## 本路线论文（18 篇）
+## 本路线论文（20 篇）
 
-### 报告派生卡（9 篇）
+### 报告派生卡（10 篇）
 
 - [[02 FewMMBench]] — 评估26个开源MLLMs的ICL与CoT提示
 - [[03 FLARE]] — 反射机制+少量参考示例优化指令
@@ -29,8 +29,9 @@ created: 2026-11-30
 - [[24 ICL as Bayesian]] — ICL风险分解为贝叶斯差距与后验方差
 - [[25 Meta-Sel]] — 监督元学习评分函数选择演示
 - [[26 FairTPT]] — 最小化目标边际熵、最大化虚假边际熵
+- [[29 DeIL Direct-and-Inverse CLIP]] — CLIPN逆向判噪+CLIP正向纠错+DALL-E扩样，可训练DeIL-Adapter分类对比联合学习
 
-### 导入卡（9 篇）
+### 导入卡（10 篇）
 
 - [[005 Matching Networks for One Shot Learning]] — 预测方式：用 attention kernel 对支持集做加权求和，$\hat{y}=\sum_i a(x,x_i)y_i$，不做梯度更新
 - [[055 基于贝叶斯脉冲神经网络的小样本图像分类算法研究]] — 用脉冲神经网络（SNN）承载少样本图像分类，主打低能耗
@@ -41,6 +42,7 @@ created: 2026-11-30
 - [[076 Conditional Prompt Learning]] — 诊断 CoOp：学到的静态提示在未见类上不泛化（base→new 明显掉点）
 - [[078 MaPLe Multi-modal Prompt Learning]] — 视觉与语言两侧同时学习提示，并用耦合函数保持两层提示的方向一致
 - [[079 Learning to Prompt for Vision-Language]] — 把 prompt 里的 context words 变成可学习的连续向量（16 或 8 个 token）
+- [[083 Lightweight CNN–Transformer Hybrid Network]] — 设计 Lite-Conv 与 Lite-ViT 交替的轻量混合骨干，结合伪标签引导与对比边界增强模块训练。
 
 ## 优势
 

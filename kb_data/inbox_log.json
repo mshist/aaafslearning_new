@@ -65,5 +65,108 @@
     ],
     "skipped": [],
     "failed": []
+  },
+  {
+    "batch": "2026-12-17 13:21",
+    "items": [
+      {
+        "no": 81,
+        "card": "081 Accepted 2 July 2025 Published online 31",
+        "title": "Accepted: 2 July 2025 / Published online: 31 July 2025",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Model-based",
+        "year": 2015,
+        "text_chars": 68445,
+        "attachment": "_attachments/收件箱/03_Lightweight_FSL_Crop_Pest_Disease_AI_Review_2025.pdf",
+        "error": ""
+      },
+      {
+        "no": 82,
+        "card": "082 AgriFewNet—A Lightweight RGB Few-Shot",
+        "title": "AgriFewNet—A Lightweight RGB Few-Shot Learning Model for Efficient Plant Disease Classification",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Optimization-based",
+        "year": 2015,
+        "text_chars": 80072,
+        "attachment": "_attachments/收件箱/04_AgriFewNet_Applied_Sciences_2025.pdf",
+        "error": ""
+      },
+      {
+        "no": 83,
+        "card": "083 Lightweight CNN–Transformer Hybrid Network",
+        "title": "Lightweight CNN–Transformer Hybrid Network with Contrastive Learning for Few-Shot Noxious Weed Recognition",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Model-based",
+        "year": 2024,
+        "text_chars": 71952,
+        "attachment": "_attachments/收件箱/05_Lightweight_CNN_Transformer_Weed_Horticulturae_2025.pdf",
+        "error": ""
+      },
+      {
+        "no": 84,
+        "card": "084 Prune-FSL Pruning-Based Lightweight",
+        "title": "Prune-FSL: Pruning-Based Lightweight Few-Shot Learning for Plant Disease Identification",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Optimization-based",
+        "year": 2020,
+        "text_chars": 56319,
+        "attachment": "_attachments/收件箱/07_Prune-FSL_Agronomy_2024.pdf",
+        "error": ""
+      },
+      {
+        "no": 85,
+        "card": "085 Enhancing Few-Shot Learning in Lightweight",
+        "title": "Enhancing Few-Shot Learning in Lightweight Models via Dual-Faceted Knowledge Distillation",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Metric-based",
+        "year": 2015,
+        "text_chars": 62101,
+        "attachment": "_attachments/收件箱/08_Dual-Faceted_KD_Lightweight_FSL_Sensors_2024.pdf",
+        "error": ""
+      },
+      {
+        "no": 86,
+        "card": "086 Revisiting Prototypical Network for Cross",
+        "title": "Revisiting Prototypical Network for Cross Domain Few-Shot Learning",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Metric-based",
+        "year": null,
+        "text_chars": 46022,
+        "attachment": "_attachments/收件箱/10_LDP-Net_Revisiting_Prototypical_Network_CVPR_2023.pdf",
+        "error": ""
+      },
+      {
+        "no": 87,
+        "card": "087 Does Combining Parameter-efficient Modules",
+        "title": "Does Combining Parameter-efficient Modules ImproveFew-shot Transfer Accuracy?",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Optimization-based",
+        "year": 2024,
+        "text_chars": 50393,
+        "attachment": "_attachments/收件箱/2402.15414.pdf",
+        "error": ""
+      },
+      {
+        "no": 88,
+        "card": "088 A Novel Lightweight Multi-Scale Branching",
+        "title": "A Novel Lightweight Multi-Scale Branching Encoder for Few-Shot Image Classification",
+        "cat": "paper",
+        "kind": "研究论文",
+        "family": "Metric-based",
+        "year": 2026,
+        "text_chars": 122807,
+        "attachment": "_attachments/收件箱/2611.00099.pdf",
+        "error": ""
+      }
+    ],
+    "skipped": [],
+    "failed": []
   }
 ]

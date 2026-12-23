@@ -2,7 +2,7 @@
 type: method
 title: "Optimization-based 优化基础"
 family: "Optimization-based"
-count: 21
+count: 25
 tags: [method]
 created: 2026-11-30
 ---
@@ -16,9 +16,9 @@ created: 2026-11-30
 
 假设“好的初始化/好的更新方向”比“好的度量”更重要：少量梯度步就能到新任务的最优附近。
 
-## 本路线论文（21 篇）
+## 本路线论文（25 篇）
 
-### 报告派生卡（7 篇）
+### 报告派生卡（8 篇）
 
 - [[10 ACSESS]] — 23种选择策略自动组合
 - [[12 Hebbian Memory Routing]] — MLP路由器控制赫布记忆贡献与更新
@@ -27,8 +27,9 @@ created: 2026-11-30
 - [[16 Federated Seizure]] — 两阶段联邦小样本学习
 - [[19 PointRFT]] — 强化微调+精度奖励与分散奖励
 - [[23 Less is More]] — AEP理论保证+降熵循环神经网络
+- [[30 ALFA Task-Adaptive Hyperparameters]] — 元网络gφ依据当前梯度与权重逐元素生成α和β，只训更新规则不训初始权重
 
-### 导入卡（14 篇）
+### 导入卡（17 篇）
 
 - [[003 基于BP-DFO Faster R-CNN的工业产品小样本表面缺陷检测模型]] — 在 FPN 结构后接「平衡金字塔」模块，让不同尺度的共享特征权重均衡，缓解特征不平衡
 - [[004 大模型参数高效微调方法综述技术趋势与挑战]] — 按「加性（Adapter/Prefix）、选择性、重参数化（LoRA 系）、混合」四类梳理参数高效微调
@@ -44,6 +45,9 @@ created: 2026-11-30
 - [[072 Model-Agnostic Meta-Learning for Fast Ad]] — 学一个「好的初始化」$\theta$，使新任务上少量梯度步即可适应
 - [[077 Tip-Adapter Training-free Adaption of CLIP]] — 免训练：支持集特征 + one-hot 标签构成 key-value 缓存
 - [[080 ProKeR A Kernel Perspective on Few-Shot]] — Tip-Adapter 的 $\exp(-\beta(1-xS^\top))$ 就是 RBF 核，其第二项等于 Nadaraya-Watso
+- [[082 AgriFewNet—A Lightweight RGB Few-Shot]] — 以双空间/通道注意力的 ResNet-18 提取 RGB 特征，结合 MAML 元学习与原型分类器做少样本适配。
+- [[085 Enhancing Few-Shot Learning in Lightweight]] — 以 ResNet12 为教师，对学生 Conv4 同时做基类输出 KL 蒸馏和经 Tukey 幂阶梯校准的特征 MSE 蒸馏，测试时用支持集训练逻辑回归分类器。
+- [[087 Does Combining Parameter-efficient Modules]] — 冻结基础模型，将多个预训练 LoRA 增量做等权平均或学习 softmax 加权平均后用于下游少样本适配。
 
 ## 优势
 
